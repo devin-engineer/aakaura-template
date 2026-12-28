@@ -61,7 +61,7 @@ export default async function ProductPage({ params }: Params) {
     <div {...k("ProductDetailPage-desktop.PdpDesktopMainEl|ProductDetailPage-mobile.PdpMobileMainEl")} className="relative z-0 -mt-[100px] min-h-screen">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
-      <Hero image={v0.images.styled[0]} target="product" />
+      <Hero image={v0.images.styled[0] ?? v0.images.product[0]} target="product" />
 
       <div id="product">
         <Suspense>

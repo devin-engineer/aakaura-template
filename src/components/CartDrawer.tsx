@@ -20,10 +20,10 @@ import type { ListingItem, CartVariantInfo } from "@/lib/types";
  * KSHM mini cart: right drawer (420 wide, 20px inset, radius 20, full screen below 768px),
  * "My Bag (N items)". Empty: illustration + message + Start Shopping + popular picks.
  * Filled: lines (finish chip, size dropdown, quantity stepper), promo banner, picks,
- * footer tag, total and Checkout (stub dialog: GoKwik / Razorpay goes here).
+ * footer tag, total and Checkout (Shopify checkout, or a stub dialog while no store is connected).
  */
 export function CartDrawer({ picks }: { picks: ListingItem[] }) {
-  const { overlay, close, cart, cartCount, cartTotal, open } = useStore();
+  const { overlay, close, cart, cartCount, cartTotal, open, notify, getCheckoutUrl } = useStore();
   const [checkout, setCheckout] = useState(false);
   const [backdrop, setBackdrop] = useState(false);
   const [variants, setVariants] = useState<Record<string, CartVariantInfo>>({});
@@ -31,6 +31,13 @@ export function CartDrawer({ picks }: { picks: ListingItem[] }) {
   const isOpen = overlay === "cart";
 
   useEffect(() => () => clearTimeout(timer.current ?? undefined), []);
+
+  // Coming back from checkout can restore the page with the backdrop still up.
+  useEffect(() => {
+    const onShow = (e: PageTransitionEvent) => e.persisted && setBackdrop(false);
+    window.addEventListener("pageshow", onShow);
+    return () => window.removeEventListener("pageshow", onShow);
+  }, []);
 
   const ids = cart.map((l) => l.variantId).join(",");
   useEffect(() => {
@@ -53,13 +60,20 @@ export function CartDrawer({ picks }: { picks: ListingItem[] }) {
       currency: "INR",
       value: cartTotal,
       num_items: cartCount,
-      contents: cart.map((l) => ({ id: l.variantId, quantity: l.quantity })),
+      contents: cart.map((l) => ({ id: l.merchandiseId ?? l.variantId, quantity: l.quantity })),
     });
     close();
     setBackdrop(true);
-    timer.current = setTimeout(() => {
+    timer.current = setTimeout(async () => {
+      try {
+        const url = await getCheckoutUrl();
+        if (url) return window.location.assign(url);
+        setCheckout(true);
+      } catch (error) {
+        notify("Checkout didn't open", error instanceof Error ? error.message : "Please try again.");
+        open("cart");
+      }
       setBackdrop(false);
-      setCheckout(true);
     }, 380);
   };
 

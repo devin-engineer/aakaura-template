@@ -11,6 +11,7 @@ import { Footer } from "@/components/Footer";
 import { PageViewTracker } from "@/components/PageViewTracker";
 import { buildMenus } from "@/components/nav/mega";
 import { getChakras, getCollections, getRail } from "@/lib/catalog";
+import { shopifyEnabled } from "@/lib/shopify/config";
 import { brand, palette } from "@/theme/tokens";
 
 const display = Cormorant_Garamond({ subsets: ["latin"], weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--font-display", display: "swap" });
@@ -31,11 +32,16 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const featured = fresh.slice(0, 7);
   return (
     <html lang="en-IN" className={`${display.variable} ${sans.variable}`}>
+      {shopifyEnabled && (
+        <head>
+          <script async type="module" src="https://cdn.shopify.com/storefront/standard-actions.js" />
+        </head>
+      )}
       <body>
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[400] focus:rounded-full focus:bg-accent focus:px-4 focus:py-2 focus:text-accent-ink">
           Skip to content
         </a>
-        <StoreProvider>
+        <StoreProvider shopify={shopifyEnabled}>
           <PageViewTracker />
           <AnnouncementBar variant="desktop" />
           <Header menus={menus} featured={featured} />

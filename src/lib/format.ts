@@ -3,12 +3,12 @@ import type { ImageRef } from "./types";
 const CLOUD = "https://res.cloudinary.com/dkhsnhjrh/image/upload";
 
 /**
- * Build an image URL. An absolute URL in `id` passes through unchanged; that is how the placeholder
+ * Build an image URL. An absolute URL or root path in `id` passes through unchanged; that is how the placeholder
  * catalogue references its borrowed reference-store imagery. Any other `id` is an Aakaura Cloudinary
  * public id, filled to `w`×`h`; `crop` (gravity) and `zoom` pick the framing.
  */
 export function imageUrl(img: ImageRef, w: number, h?: number) {
-  if (/^https?:\/\//.test(img.id)) return img.id;
+  if (/^(https?:\/)?\//.test(img.id)) return img.id;
   const gravity = img.crop ?? "g_center";
   const size = `w_${w}${h ? `,h_${h}` : ""}`;
   const steps = [];

@@ -65,7 +65,7 @@ export function RatingRow({ vp, rating, materialLine }: { vp: Vp; rating: Rating
 }
 
 /** Price block with the "Inclusive of taxes" line and the round badge image. */
-export function PriceBlock({ vp, product }: { vp: Vp; product: Product }) {
+export function PriceBlock({ vp, price: value, priceTodo }: { vp: Vp; price: number; priceTodo: boolean }) {
   const badge = info.badge.image as ImageRef;
   const badgeImg = (
     <div {...k(pdpName(vp, "PriceBlockBadgeWrap"))} className="relative shrink-0">
@@ -74,7 +74,7 @@ export function PriceBlock({ vp, product }: { vp: Vp; product: Product }) {
   );
   const price = (
     <span {...k(pdpName(vp, "Price"))} className="text-[24px] font-[450] leading-[28.8px] text-ink">
-      <Price value={product.price} todo={product.priceTodo} />
+      <Price value={value} todo={priceTodo} />
     </span>
   );
   const meta = (

@@ -7,11 +7,13 @@
     "build": "next build",
     "start": "next start -p 3100",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && hydrogen gql check --fail-on-warn",
     "shots": "node scripts/screenshots.mjs",
-    "parity": "node scripts/parity/compare.mjs"
+    "parity": "node scripts/parity/compare.mjs",
+    "seed:shopify": "node scripts/seed-shopify.mjs"
   },
   "dependencies": {
+    "@shopify/hydrogen": "^2026.10.5",
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

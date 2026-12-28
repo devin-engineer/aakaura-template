@@ -34,10 +34,15 @@ export function ProductDetail({ product, collectionName }: { product: Product; c
   const { addToCart, open } = useStore();
 
   const variantParam = params.get("variant");
-  const variant = product.variants.find((v) => v.id === variantParam) ?? product.variants[0];
-  const firstAvailable = variant.sizes.find((s) => s.available)?.label ?? null;
+  // Shopify and ad links (`?variant=<numeric id>`) arrive as option names, e.g. `?Finish=Walnut&Size=M`.
+  const optionValues = [...params.values()];
+  const variant = product.variants.find((v) => v.id === variantParam) ?? product.variants.find((v) => optionValues.includes(v.name)) ?? product.variants[0];
+  const firstAvailable = (variant.sizes.find((s) => s.available && optionValues.includes(s.label)) ?? variant.sizes.find((s) => s.available))?.label ?? null;
   const [picked, setPicked] = useState<{ variantId: string; label: string } | null>(null);
   const size = picked && picked.variantId === variant.id && variant.sizes.some((s) => s.label === picked.label && s.available) ? picked.label : firstAvailable;
+  const option = variant.sizes.find((s) => s.label === size);
+  const price = option?.price ?? product.price;
+  const contentId = option?.merchandiseId ?? variant.id;
 
   const [addedKey, setAddedKey] = useState<string | null>(null);
   const selectionKey = `${variant.id}::${size ?? ""}`;
@@ -51,8 +56,8 @@ export function ProductDetail({ product, collectionName }: { product: Product; c
   useEffect(() => {
     if (viewed.current === variant.id) return;
     viewed.current = variant.id;
-    track("ViewContent", { currency: "INR", value: product.price, content_ids: [variant.id], contents: [{ id: variant.id, quantity: 1 }], content_type: "product" });
-  }, [variant.id, product.price]);
+    track("ViewContent", { currency: "INR", value: price, content_ids: [contentId], contents: [{ id: contentId, quantity: 1 }], content_type: "product" });
+  }, [variant.id, price, contentId]);
 
   const chooseVariant = (id: string) => {
     setPicked(null);
@@ -69,12 +74,13 @@ export function ProductDetail({ product, collectionName }: { product: Product; c
     if (!size) return;
     addToCart({
       variantId: variant.id,
+      merchandiseId: option?.merchandiseId,
       productId: product.id,
       handle: product.handle,
       title: product.title,
       variantTitle: `${variant.name} / ${size}`,
       options: { Finish: variant.name, Size: size },
-      price: product.price,
+      price,
       image: variant.images.product[0],
       url: productHref(product.handle, variant.id),
     });
@@ -112,7 +118,7 @@ export function ProductDetail({ product, collectionName }: { product: Product; c
                   <RatingRow vp="desktop" rating={product.rating} materialLine={product.materialLine} />
                 </div>
                 <div {...k(`${DESKTOP}.PdpDesktopPriceSectionEl`)} className="flex flex-col gap-[24px]">
-                  <PriceBlock vp="desktop" product={product} />
+                  <PriceBlock vp="desktop" price={price} priceTodo={product.priceTodo} />
                   <OfferStrip vp="desktop" />
                 </div>
               </div>
@@ -140,7 +146,7 @@ export function ProductDetail({ product, collectionName }: { product: Product; c
             </div>
             <FinishPicker vp="mobile" variants={product.variants} variantId={variant.id} onVariant={chooseVariant} />
             <div {...k(`${MOBILE}.PdpMobilePriceSectionEl`)} className="flex flex-col gap-[24px]">
-              <PriceBlock vp="mobile" product={product} />
+              <PriceBlock vp="mobile" price={price} priceTodo={product.priceTodo} />
               <OfferStrip vp="mobile" />
             </div>
           </div>
@@ -159,7 +165,7 @@ export function ProductDetail({ product, collectionName }: { product: Product; c
         sectionRef={sectionRef}
         variant={variant}
         size={size}
-        price={product.price}
+        price={price}
         priceTodo={product.priceTodo}
         added={added}
         disabled={!size}
