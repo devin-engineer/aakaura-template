@@ -14,7 +14,7 @@ import { track } from "@/lib/track";
 import { productHref } from "@/lib/links";
 import { k } from "@/lib/parity";
 import info from "@/data/pdp/info.json";
-import type { Product } from "@/lib/types";
+import type { Product, SizeOption } from "@/lib/types";
 
 const DESKTOP = "ProductDetailPage-desktop";
 const MOBILE = "ProductDetailPage-mobile";
@@ -35,9 +35,12 @@ export function ProductDetail({ product, collectionName }: { product: Product; c
 
   const variantParam = params.get("variant");
   // Shopify and ad links (`?variant=<numeric id>`) arrive as option names, e.g. `?Finish=Walnut&Size=M`.
-  const optionValues = [...params.values()];
-  const variant = product.variants.find((v) => v.id === variantParam) ?? product.variants.find((v) => optionValues.includes(v.name)) ?? product.variants[0];
-  const firstAvailable = (variant.sizes.find((s) => s.available && optionValues.includes(s.label)) ?? variant.sizes.find((s) => s.available))?.label ?? null;
+  const isLinked = (s: SizeOption) => Boolean(s.selectedOptions?.length) && s.selectedOptions!.every((o) => params.get(o.name) === o.value);
+  const variant = product.variants.find((v) => v.id === variantParam) ?? product.variants.find((v) => v.sizes.some(isLinked)) ?? product.variants[0];
+  const linked = variant.sizes.find(isLinked);
+  // A linked size that is sold out stays unselected rather than swapping in another one.
+  const preselected = linked ?? variant.sizes.find((s) => s.available);
+  const firstAvailable = preselected?.available ? preselected.label : null;
   const [picked, setPicked] = useState<{ variantId: string; label: string } | null>(null);
   const size = picked && picked.variantId === variant.id && variant.sizes.some((s) => s.label === picked.label && s.available) ? picked.label : firstAvailable;
   const option = variant.sizes.find((s) => s.label === size);

@@ -20,6 +20,8 @@ export type SizeOption = {
   available: boolean;
   /** Shopify variant (finish + size); absent on the local JSON catalogue. */
   merchandiseId?: string;
+  /** Shopify option names and values, as they appear in linked product URLs. */
+  selectedOptions?: { name: string; value: string }[];
   /** Set when sizes can be priced separately; otherwise the product price applies. */
   price?: number;
 };

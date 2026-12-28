@@ -93,6 +93,7 @@ function toVariants(p: ShopifyProduct): Variant[] {
       detailCm: v.sizeCm?.value ?? "",
       available: v.availableForSale,
       merchandiseId: v.id,
+      selectedOptions: v.selectedOptions,
       price: Number(v.price.amount),
     };
     const existing = out.get(name);
