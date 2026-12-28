@@ -1,0 +1,58 @@
+// Remaining mobile states (search lives inside the mobile menu on KSHM). Throttled, read-only.
+import { chromium } from "playwright";
+const BASE = "https://www.shopkshm.com";
+const OUT = new URL("../docs/ref/", import.meta.url).pathname;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const browser = await chromium.launch({ channel: "chrome", headless: true });
+try {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, locale: "en-IN" });
+  const page = await ctx.newPage();
+  const shot = (n) => page.screenshot({ path: `${OUT}${n}-mobile.png` }).then(() => console.log("captured", n));
+  await page.goto(BASE + "/", { waitUntil: "domcontentloaded" });
+  await sleep(3000);
+  await page.getByRole("button", { name: "Open menu" }).click();
+  await sleep(900);
+  await shot("state-mobile-menu");
+  await page.getByRole("searchbox", { name: "Search products" }).first().click().catch(() => {});
+  await sleep(900);
+  await shot("state-search");
+  await page.keyboard.press("Escape");
+  await page.goto(BASE + "/", { waitUntil: "domcontentloaded" });
+  await sleep(2500);
+  await page.locator("footer").scrollIntoViewIfNeeded();
+  await sleep(800);
+  await page.locator("footer").screenshot({ path: `${OUT}state-footer-newsletter-mobile.png` });
+  await sleep(1500);
+  await page.goto(BASE + "/collections", { waitUntil: "domcontentloaded" });
+  await sleep(3000);
+  await page.getByRole("button", { name: /Sort by/ }).first().click().catch(() => {});
+  await sleep(800);
+  await shot("state-sort");
+  await page.mouse.click(5, 300);
+  await sleep(600);
+  await page.getByRole("button", { name: "Filter" }).first().click().catch(() => {});
+  await sleep(900);
+  await shot("state-filter");
+  await sleep(1500);
+  await page.goto(BASE + "/products/rootsup-pants/m", { waitUntil: "domcontentloaded" });
+  await sleep(3000);
+  const m = page.getByRole("button", { name: "M", exact: true }).first();
+  await m.scrollIntoViewIfNeeded();
+  await m.click();
+  await sleep(600);
+  await shot("state-pdp-size-selected");
+  await page.getByRole("button", { name: "Size guide" }).click();
+  await sleep(900);
+  await shot("state-size-guide");
+  await page.getByRole("button", { name: "Close size guide" }).click();
+  await sleep(600);
+  await page.getByRole("button", { name: "Add to Bag" }).click();
+  await sleep(700);
+  await shot("state-add-to-bag");
+  await sleep(2500);
+  await page.getByRole("button", { name: /Open cart/ }).click();
+  await sleep(900);
+  await shot("state-cart-with-item");
+} finally {
+  await browser.close();
+}
