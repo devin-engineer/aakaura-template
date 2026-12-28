@@ -34,7 +34,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     <html lang="en-IN" className={`${display.variable} ${sans.variable}`}>
       {shopifyEnabled && (
         <head>
-          <script async type="module" src="https://cdn.shopify.com/storefront/standard-actions.js" />
+          {/* Not async: Hydrogen sets the bag up at DOMContentLoaded and needs this to have run by then. Module scripts are deferred, so it doesn't block rendering. */}
+          {/* eslint-disable-next-line @next/next/no-sync-scripts */}
+          <script type="module" src="https://cdn.shopify.com/storefront/standard-actions.js" />
         </head>
       )}
       <body>
