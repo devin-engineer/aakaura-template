@@ -1,0 +1,149 @@
+{
+  "categories": ["All", "Chakras", "Craft", "Rituals", "Gifting"],
+  "posts": [
+    {
+      "slug": "placeholder-story-of-the-seven-chakras",
+      "title": "PLACEHOLDER: A gentle guide to the seven chakras",
+      "category": "Chakras",
+      "author": "PLACEHOLDER Author",
+      "date": "2026-12-01",
+      "excerpt": "PLACEHOLDER: A gentle guide to the seven chakras, written as a field note for anyone who still finds a little magic in an ordinary day. Some days feel flat and grey; then something small breaks through, maybe the colour of the evening sky, a quiet cup of tea, a song you had forgotten. These moments are not extras — they are what make a day feel lived in. This entry is the beginning of a longer story about colour, craft and the small rituals that hold a day together…",
+      "cover": { "id": "https://cdn.shopify.com/s/files/1/0824/4920/3490/articles/design_diary_2.webp?v=1793871914" },
+      "body": [
+        { "type": "p", "text": "PLACEHOLDER: For everyone who still finds a little magic in an ordinary day." },
+        { "type": "img", "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/design%20diary%20jumpsuit.webp" }, "alt": "Placeholder article illustration" },
+        { "type": "p", "text": "PLACEHOLDER paragraph: some days feel flat and grey. The same route, the same screens, the same quiet hours in between. Then something small breaks through — maybe the colours of the evening sky, a song you did not expect, an ask for one more story from a friend — and suddenly the day feels full of possibility. These moments are not extras. They are what make a day feel lived in, and this journal entry grew out of that same feeling." },
+        { "type": "p", "text": "PLACEHOLDER paragraph: that belief gave us our first collection, a small set of pieces that began with a simple wish — to celebrate the colourful bits of ourselves and nudge you out of a colourless week." },
+        { "type": "h3", "text": "PLACEHOLDER: Where the story went next" },
+        { "type": "p", "text": "PLACEHOLDER paragraph: it was meant to be the first chapter of a longer story. As we sat with it, we found ourselves wanting to follow that thread somewhere new, somewhere a little more curious." },
+        { "type": "p", "text": "PLACEHOLDER paragraph: we thought of old tales about staying curious enough to look twice, about finding beauty just beyond the everyday, and about the people who see the world a little differently and find meaning in the unfinished." },
+        { "type": "p", "text": "PLACEHOLDER paragraph: that was the feeling we wanted to make. We thought of the people who live this way — makers, gardeners, teachers and everyday artists — and how our first piece began as something for creative people who find wonder in the smallest things." },
+        { "type": "h3", "text": "PLACEHOLDER: Patchwork pockets, full of fragments" },
+        { "type": "p", "text": "PLACEHOLDER paragraph: look into the pockets of anyone who makes things. You will find a pencil stub, a scrap of cloth, a folded note, a pebble from a walk. Small fragments that do not look like much on their own, but together they tell a story." },
+        { "type": "p", "text": "PLACEHOLDER paragraph: so we gave our pieces pockets that tell that story. Three patchwork pockets, in contrasting colours and quiet patterns, each one a little different from the next." },
+        { "type": "h3", "text": "PLACEHOLDER: Made to leave room for ideas" },
+        { "type": "p", "text": "PLACEHOLDER paragraph: we began by picturing someone who moves between the studio, the garden and the everyday, someone who needs room to stretch and think and sit on the floor." },
+        { "type": "p", "text": "PLACEHOLDER paragraph: the answer was a relaxed, easy shape with a deep neckline and a soft waist, cut so it can be worn for a long afternoon of work or a slow evening walk. Nothing fussy, nothing that asks to be looked after." },
+        { "type": "p", "text": "PLACEHOLDER paragraph: we made it in one calm colour, a deep shade that shifts with the light. It is a colour that goes with everything and still feels like a small decision to notice the day." },
+        { "type": "p", "text": "PLACEHOLDER paragraph: each piece is finished by hand in small batches, and no two are exactly alike." },
+        { "type": "img", "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/blog/cover/Untitled%20Design%20(4).webp" }, "alt": "Placeholder article illustration" },
+        { "type": "h3", "text": "PLACEHOLDER: What to wear to a studio or art class" },
+        { "type": "p", "text": "PLACEHOLDER paragraph: a studio day asks for clothes that can take a little paint and still look put together on the way home. Layer a soft shirt underneath, roll the sleeves, and let the shape do the rest." },
+        { "type": "p", "text": "PLACEHOLDER paragraph: pair it with flat shoes and a canvas bag for brushes, a notebook and a bottle of water. Keep the palette quiet so the work can be loud." },
+        { "type": "p", "text": "PLACEHOLDER paragraph: for cooler mornings, add a light knit in a tone that echoes the piece, and a scarf that can be folded away when the room warms up." },
+        { "type": "p", "text": "PLACEHOLDER paragraph: the idea is not to dress for the class, but to dress for the way you want to feel while making something." },
+        { "type": "p", "text": "PLACEHOLDER paragraph: explore more of our journal for notes on materials, care and the rituals around making." }
+      ]
+    },
+    {
+      "slug": "placeholder-how-our-pieces-are-hand-shaped",
+      "title": "PLACEHOLDER: How our pieces are hand-shaped",
+      "category": "Craft",
+      "author": "PLACEHOLDER Author",
+      "date": "2026-11-24",
+      "excerpt": "PLACEHOLDER: a short field note on the hands, tools and small decisions behind each piece we make, from first sketch to final stitch.",
+      "cover": { "id": "https://cdn.shopify.com/s/files/1/0824/4920/3490/articles/Must_Have_Work_Pants_Women_Can_Wear_to_Office_Everyday_Thumbnail_KSHM.png?v=1764936587" },
+      "body": [{ "type": "p", "text": "PLACEHOLDER paragraph. Replace with real article content from the CMS." }]
+    },
+    {
+      "slug": "placeholder-a-morning-ritual-with-aakaant",
+      "title": "PLACEHOLDER: A slow morning ritual",
+      "category": "Rituals",
+      "author": "PLACEHOLDER Author",
+      "date": "2026-11-20",
+      "excerpt": "PLACEHOLDER: a short field note on the first hour of the day — warm water, an open window and a few unhurried minutes before the world wakes.",
+      "cover": { "id": "https://cdn.shopify.com/s/files/1/0824/4920/3490/articles/How_to_Choose_the_Best_Mens_Cycling_Shorts_Guide_Thumbnail_KSHM_4e24d8b7-8662-44e3-87f2-5ca5e853c7d9.png?v=1764841467" },
+      "body": [{ "type": "p", "text": "PLACEHOLDER paragraph." }]
+    },
+    {
+      "slug": "placeholder-gifts-that-carry-intention",
+      "title": "PLACEHOLDER: Gifts that carry intention",
+      "category": "Gifting",
+      "author": "PLACEHOLDER Author",
+      "date": "2026-11-12",
+      "excerpt": "PLACEHOLDER: a short field note on choosing gifts with care — a few questions to ask yourself before you wrap something up for someone you love.",
+      "cover": { "id": "https://cdn.shopify.com/s/files/1/0824/4920/3490/articles/Easy_Guide_to_Beach_Outfits_for_Men_Thumbnail_KSHM.png?v=1764939952" },
+      "body": [{ "type": "p", "text": "PLACEHOLDER paragraph." }]
+    },
+    {
+      "slug": "placeholder-heart-chakra-and-everyday-balance",
+      "title": "PLACEHOLDER: The Heart Chakra and everyday balance",
+      "category": "Chakras",
+      "author": "PLACEHOLDER Author",
+      "date": "2026-11-05",
+      "excerpt": "PLACEHOLDER: a short field note on the fourth chakra, and on the small habits that help us stay kind to ourselves and to each other.",
+      "cover": { "id": "https://cdn.shopify.com/s/files/1/0824/4920/3490/articles/What_Should_Men_Not_Wear_In_An_Office_Party_Thumbnail_KSHM.png?v=1764137328" },
+      "body": [{ "type": "p", "text": "PLACEHOLDER paragraph." }]
+    },
+    {
+      "slug": "placeholder-caring-for-handmade-ceramics",
+      "title": "PLACEHOLDER: Caring for handmade ceramics",
+      "category": "Craft",
+      "author": "PLACEHOLDER Author",
+      "date": "2026-10-28",
+      "excerpt": "PLACEHOLDER: a short field note on washing, storing and living with handmade ceramics so they last for years of daily use.",
+      "cover": { "id": "https://cdn.shopify.com/s/files/1/0824/4920/3490/articles/What_Should_a_Man_Wear_On_The_First_Date_Outfit_Thumbnail_KSHM.png?v=1764065449" },
+      "body": [{ "type": "p", "text": "PLACEHOLDER paragraph." }]
+    },
+    {
+      "slug": "placeholder-wall-hangings-for-calm-spaces",
+      "title": "PLACEHOLDER: Wall hangings for calm spaces",
+      "category": "Rituals",
+      "author": "PLACEHOLDER Author",
+      "date": "2026-10-20",
+      "excerpt": "PLACEHOLDER: a short field note on the pieces we hang on our walls, and how a single woven panel can change the mood of a room.",
+      "cover": { "id": "https://cdn.shopify.com/s/files/1/0824/4920/3490/articles/WhatsApp_Image_2025-08-04_at_11.33.00.jpg?v=1763379574" },
+      "body": [{ "type": "p", "text": "PLACEHOLDER paragraph." }]
+    },
+    {
+      "slug": "placeholder-five-ways-to-slow-down",
+      "title": "PLACEHOLDER: Five ways to slow down this week",
+      "category": "Rituals",
+      "author": "PLACEHOLDER Author",
+      "date": "2026-10-12",
+      "excerpt": "PLACEHOLDER: a short field note with five simple ideas for a slower week — from a phone-free breakfast to one long walk without a destination.",
+      "cover": { "id": "https://cdn.shopify.com/s/files/1/0824/4920/3490/articles/Artboard_3_33ae95ab-95ed-42ea-b6da-518f168780a2.jpg?v=1774868278" },
+      "body": [{ "type": "p", "text": "PLACEHOLDER paragraph." }]
+    },
+    {
+      "slug": "placeholder-notes-on-natural-dyes",
+      "title": "PLACEHOLDER: Notes on natural dyes and colour",
+      "category": "Craft",
+      "author": "PLACEHOLDER Author",
+      "date": "2026-10-05",
+      "excerpt": "PLACEHOLDER: a short field note on the roots, flowers and barks that give our fabrics their colour, and why no two dye lots match.",
+      "cover": { "id": "https://cdn.shopify.com/s/files/1/0824/4920/3490/articles/Blog_Image_2.jpg?v=1763379784" },
+      "body": [{ "type": "p", "text": "PLACEHOLDER paragraph." }]
+    },
+    {
+      "slug": "placeholder-a-table-for-guests",
+      "title": "PLACEHOLDER: A table set for guests",
+      "category": "Gifting",
+      "author": "PLACEHOLDER Author",
+      "date": "2026-09-28",
+      "excerpt": "PLACEHOLDER: a short field note on setting a table that feels generous without being fussy — linen, clay and a few stems from the garden.",
+      "cover": { "id": "https://cdn.shopify.com/s/files/1/0824/4920/3490/articles/Artboard_6_65eeac3b-ff3d-439f-b1a3-c14ae70524ce.jpg?v=1763379923" },
+      "body": [{ "type": "p", "text": "PLACEHOLDER paragraph." }]
+    },
+    {
+      "slug": "placeholder-the-colour-of-clay",
+      "title": "PLACEHOLDER: The colour of clay, after the rain",
+      "category": "Chakras",
+      "author": "PLACEHOLDER Author",
+      "date": "2026-09-21",
+      "excerpt": "PLACEHOLDER: a short field note on the root chakra, grounded in the warm earth tones we keep coming back to in our studio palette.",
+      "cover": { "id": "https://cdn.shopify.com/s/files/1/0824/4920/3490/articles/banner.jpg?v=1763379934" },
+      "body": [{ "type": "p", "text": "PLACEHOLDER paragraph." }]
+    },
+    {
+      "slug": "placeholder-what-we-make-next",
+      "title": "PLACEHOLDER: What we are making next",
+      "category": "Craft",
+      "author": "PLACEHOLDER Author",
+      "date": "2026-09-14",
+      "excerpt": "PLACEHOLDER: a short field note from the studio bench, looking ahead to the next small batch of pieces and the ideas behind them.",
+      "cover": { "id": "https://cdn.shopify.com/s/files/1/0824/4920/3490/articles/Artboard_1_1_883d6fa2-fc14-497e-b16c-6618eb43a51d.jpg?v=1763379952" },
+      "body": [{ "type": "p", "text": "PLACEHOLDER paragraph." }]
+    }
+  ]
+}

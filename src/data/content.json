@@ -1,0 +1,83 @@
+{
+  "faq": [
+    { "q": "PLACEHOLDER: What if an item in my order is missing?", "a": "PLACEHOLDER: answer from Aakaura's support policy." },
+    { "q": "PLACEHOLDER: How long does delivery take?", "a": "PLACEHOLDER: delivery timelines." },
+    { "q": "PLACEHOLDER: Can I request a custom size or finish?", "a": "PLACEHOLDER: customisation policy." },
+    { "q": "PLACEHOLDER: Can I change the delivery address after ordering?", "a": "PLACEHOLDER: address change policy." },
+    { "q": "PLACEHOLDER: Are handmade pieces exactly like the photos?", "a": "PLACEHOLDER: natural variation note." }
+  ],
+  "policies": {
+    "shipping-and-delivery": {
+      "title": "Shipping & Delivery",
+      "intro": "PLACEHOLDER: one-line summary of shipping.",
+      "sections": [
+        { "h": "Domestic Shipping", "p": ["PLACEHOLDER: processing time, courier partners and delivery windows."] },
+        { "h": "International Shipping", "p": ["PLACEHOLDER: whether and where Aakaura ships internationally."] },
+        { "h": "Tracking", "p": ["PLACEHOLDER: how tracking links are shared."] }
+      ]
+    },
+    "returns-and-exchanges": {
+      "title": "Returns & Exchanges",
+      "intro": "PLACEHOLDER: one-line summary of returns.",
+      "sections": [
+        { "h": "Return Window", "p": ["PLACEHOLDER: number of days and eligible items."] },
+        { "h": "How to Request", "p": ["PLACEHOLDER: steps to raise a return or exchange."] },
+        { "h": "Refunds", "p": ["PLACEHOLDER: refund method and timelines."] }
+      ]
+    },
+    "privacy-policy": {
+      "title": "Privacy Policy",
+      "intro": "PLACEHOLDER: this page must be replaced with Aakaura's reviewed privacy policy.",
+      "sections": [
+        { "h": "Information We Collect", "p": ["PLACEHOLDER."] },
+        { "h": "How We Use It", "p": ["PLACEHOLDER."] },
+        { "h": "Cookies & Tracking", "p": ["PLACEHOLDER."] },
+        { "h": "Contact", "p": ["PLACEHOLDER."] }
+      ]
+    },
+    "terms-and-conditions": {
+      "title": "Terms & Conditions",
+      "intro": "PLACEHOLDER: this page must be replaced with Aakaura's reviewed terms.",
+      "sections": [
+        { "h": "Use of the Site", "p": ["PLACEHOLDER."] },
+        { "h": "Orders & Pricing", "p": ["PLACEHOLDER."] },
+        { "h": "Intellectual Property", "p": ["PLACEHOLDER."] },
+        { "h": "Governing Law", "p": ["PLACEHOLDER."] }
+      ]
+    }
+  },
+  "contact": {
+    "blocks": [
+      { "h": "Our Studio", "p": "PLACEHOLDER: studio address." },
+      { "h": "Email", "p": "PLACEHOLDER: support email." },
+      { "h": "Country of Origin", "p": "India" }
+    ]
+  },
+  "trust": ["Hand-shaped in India", "PLACEHOLDER trust claim", "PLACEHOLDER returns promise"],
+  "why": [
+    { "h": "Hand-shaped", "p": "PLACEHOLDER: why handmade matters." },
+    { "h": "Chakra-led", "p": "PLACEHOLDER: how each piece maps to a chakra." },
+    { "h": "Made in India", "p": "PLACEHOLDER: artisans and origin." }
+  ],
+  "about": {
+    "manifesto": "PLACEHOLDER: brand manifesto paragraph. Replace with Aakaura's real story.",
+    "story": [
+      { "year": "TODO", "h": "PLACEHOLDER milestone", "p": "PLACEHOLDER: what happened." },
+      { "year": "TODO", "h": "PLACEHOLDER milestone", "p": "PLACEHOLDER: what happened." },
+      { "year": "TODO", "h": "PLACEHOLDER milestone", "p": "PLACEHOLDER: what happened." }
+    ],
+    "makers": "PLACEHOLDER: a paragraph about the artisans behind the pieces.",
+    "philosophy": [
+      { "h": "PLACEHOLDER point", "p": "PLACEHOLDER." },
+      { "h": "PLACEHOLDER point", "p": "PLACEHOLDER." },
+      { "h": "PLACEHOLDER point", "p": "PLACEHOLDER." }
+    ]
+  },
+  "testimonial": {
+    "quote": "PLACEHOLDER: a real customer quote goes here once collected (no invented testimonials).",
+    "name": "PLACEHOLDER Name",
+    "role": "PLACEHOLDER role",
+    "product": "aamoria-heart-pendant"
+  },
+  "discount": { "big": "TODO% OFF", "line": "on your first purchase", "code": "TODO" }
+}

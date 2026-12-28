@@ -1,0 +1,37 @@
+{
+  "titlePrimary": "Real homes.",
+  "titleSecondary": "Real aura.",
+  "subtitleBefore": "PLACEHOLDER: Tag ",
+  "subtitleHandle": "@aakaura.in",
+  "subtitleAfter": ". Get seen here.",
+  "graphicLeft": {
+    "tint": "accent",
+    "imageUrl": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f25e642e-cc7f-4b77-a74e-d0a814f55a4c.svg"
+  },
+  "graphicRightTop": {
+    "tint": "accent",
+    "imageUrl": "https://d116dz6qy5a9nd.cloudfront.net/uploads/76c37d1e-ede0-4af8-9fd0-4cdb70e4303a.svg"
+  },
+  "graphicRightSide": {
+    "tint": "ink",
+    "imageUrl": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b3bff1a1-4171-42b6-a0fa-b6ac5f105da6.svg"
+  },
+  "leftHero": {
+    "poster": "https://d116dz6qy5a9nd.cloudfront.net/uploads/videos/e3487f10-cff3-450d-877f-36dfd57f2bec/thumb.jpg",
+    "src": "https://d116dz6qy5a9nd.cloudfront.net/uploads/videos/e3487f10-cff3-450d-877f-36dfd57f2bec/index.m3u8"
+  },
+  "leftStackTop": { "imageUrl": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3df1841f-8ec7-4099-9c49-bbffcb526089.webp" },
+  "leftStackBottom": { "imageUrl": "https://d116dz6qy5a9nd.cloudfront.net/uploads/be1ada47-1a8c-47ea-bee9-daed07324f6b.webp" },
+  "leftBottomLeft": { "imageUrl": "https://d116dz6qy5a9nd.cloudfront.net/uploads/dcfdc55e-49d1-49c9-81b6-503ee95760d6.webp" },
+  "leftBottomMid": { "imageUrl": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6a179ffc-1b62-4b3b-ae84-864d07283445.webp" },
+  "rightTopMid": { "imageUrl": "https://d116dz6qy5a9nd.cloudfront.net/uploads/53a43a1a-2653-4714-acd6-2e40c4203c41.webp" },
+  "rightTopRight": {
+    "poster": "https://d116dz6qy5a9nd.cloudfront.net/uploads/videos/39e5f803-6972-46be-9885-7533c8de5863/thumb.jpg",
+    "src": "https://d116dz6qy5a9nd.cloudfront.net/uploads/videos/39e5f803-6972-46be-9885-7533c8de5863/index.m3u8"
+  },
+  "rightHero": {
+    "poster": "https://d116dz6qy5a9nd.cloudfront.net/uploads/videos/750f38a6-783f-4ea5-9859-f5df8c33603f/thumb.jpg",
+    "src": "https://d116dz6qy5a9nd.cloudfront.net/uploads/videos/750f38a6-783f-4ea5-9859-f5df8c33603f/index.m3u8"
+  },
+  "rightSideBottom": { "imageUrl": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ebdcd8b1-3f68-4659-997d-bad28b814143.webp" }
+}

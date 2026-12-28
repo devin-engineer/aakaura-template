@@ -1,0 +1,12 @@
+{
+  "label": "Categories",
+  "headingAccent": "Shaped",
+  "headingRest": "for every corner of your life.",
+  "watermark": "Find Your Aura",
+  "motif": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e5e56ee9-5315-48e4-aada-8848919de2c1.svg" },
+  "cards": [
+    { "collection": "aayam", "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/home/categories/5044bef2-7d6b-48bb-953c-cd55e33209bc/54646%20(2)-1797857652157.webp" } },
+    { "collection": "aakaant", "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/home/categories/32819630-a874-46f3-b200-8e282af560ca/902094679_18455737999121710_6845174247485463250_n%20(1).webp" } },
+    { "collection": "aamoria", "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e8ddbba2-6c73-40c3-a2dd-d219596911e9.webp" } }
+  ]
+}

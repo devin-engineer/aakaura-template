@@ -1,0 +1,4838 @@
+[
+  {
+    "id": "p001",
+    "handle": "aayam-root",
+    "title": "Aayam Wall Hanging · Root",
+    "collection": "aayam",
+    "category": "Wall Hangings",
+    "chakra": "root",
+    "summary": "PLACEHOLDER: one-line story for Aayam Wall Hanging · Root. Replace with real product copy.",
+    "materialLine": "Hand-knotted *natural fibres*",
+    "price": 2499,
+    "priceTodo": true,
+    "tags": [
+      "new"
+    ],
+    "rating": null,
+    "createdAt": "2026-12-01",
+    "popularity": 0,
+    "bestseller": true,
+    "variants": [
+      {
+        "id": "aayam-root--natural-jute",
+        "name": "Natural Jute",
+        "swatch": "#C8A97E",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/feaabba1-615e-4b13-b343-8cd4468d7f3e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/181b31ec-5b8d-477a-b386-9e111b3ec7fa.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3632c72f-41c5-4ad8-9661-59ce59300c29.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4440db2d-32b8-4738-83a1-3a6b002b6f31.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8bb7bddd-6242-4603-a37e-cf4f21a3f842.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/729f13d4-1dbc-4087-9555-b11b0a3307b9.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ded67460-c533-416b-ac77-0c379040db91.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8a51c620-cebc-4027-a519-8695d017d9b5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4c99f950-7044-4572-a45f-1623bf7aa9a2.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a5cb44cf-36ac-4efb-a53f-064ae88e6a4d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e8e4dc50-8d13-4b42-a7e1-fecd092b4e74.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/099ee094-58f4-4a0b-96de-f941268fdcfa.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "S",
+            "detailIn": "12\" × 12\"",
+            "detailCm": "30 × 30 cm",
+            "available": true
+          },
+          {
+            "label": "M",
+            "detailIn": "18\" × 18\"",
+            "detailCm": "45 × 45 cm",
+            "available": true
+          },
+          {
+            "label": "L",
+            "detailIn": "24\" × 24\"",
+            "detailCm": "60 × 60 cm",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6ae4ab3e-9a44-4824-8824-a9fc745e21cb.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/dbece3d4-4ca3-4385-a329-04fe7f9fb9d0.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/52af786f-cfc2-4446-915c-41ebbd8de974.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6e80ee99-faac-4dea-b66a-c60153a775a5.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aayam-root--ink-thread",
+        "name": "Ink Thread",
+        "swatch": "#27190B",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ce4cd3ba-0c8d-4217-98c0-8f1f83b3935d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1e57284d-d3a9-4323-a379-17cdcf178f36.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c84bb609-fe5a-4c15-9d59-70d0b523b6e4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b39b62f1-9408-4b0c-9873-8630dfc07875.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6c2593a5-6d65-4961-bd5d-9589475c7ad4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b837c1bb-aac9-4a64-a5ef-db1e03a5675a.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bb344ee4-a144-4c5e-a525-b3f34017617d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9a93bf57-efe8-4d92-9c21-2b42b27a1332.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c72f1bca-cf38-41de-bb78-ba1e2d306ab4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/486da666-dd78-4fdb-99d7-9f77ff3c9ad4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/02a8a828-6bd4-4d24-adb3-be9a7bfe24c9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a89c63b8-4f0a-4c2d-b10f-f6e5e2534cad.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "S",
+            "detailIn": "12\" × 12\"",
+            "detailCm": "30 × 30 cm",
+            "available": true
+          },
+          {
+            "label": "M",
+            "detailIn": "18\" × 18\"",
+            "detailCm": "45 × 45 cm",
+            "available": true
+          },
+          {
+            "label": "L",
+            "detailIn": "24\" × 24\"",
+            "detailCm": "60 × 60 cm",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6e9a222a-a76f-4e20-9f3a-a8cb6f31e0f1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2b4c92f6-e72b-4a18-a5ec-f5c14f70b178.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/95db9259-a0dd-46e0-ac38-345c3182d953.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f64b4c0b-7c18-490c-97c4-65d32fe6d3e8.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Muladhara intention",
+        "body": "PLACEHOLDER: how the piece relates to the Root Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p002",
+    "handle": "aayam-heart",
+    "title": "Aayam Wall Hanging · Heart",
+    "collection": "aayam",
+    "category": "Wall Hangings",
+    "chakra": "heart",
+    "summary": "PLACEHOLDER: one-line story for Aayam Wall Hanging · Heart. Replace with real product copy.",
+    "materialLine": "Hand-knotted *natural fibres*",
+    "price": 2599,
+    "priceTodo": true,
+    "tags": [
+      "limited"
+    ],
+    "rating": null,
+    "createdAt": "2026-11-08",
+    "popularity": 37,
+    "bestseller": false,
+    "variants": [
+      {
+        "id": "aayam-heart--natural-jute",
+        "name": "Natural Jute",
+        "swatch": "#C8A97E",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ee360596-dc0b-4d66-89d2-48d60c230364.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/dc906803-abfe-4696-a9e6-1f78a571c965.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1a6b1cff-a404-49f7-b3f6-7b816164cd11.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f9df5363-09a0-4013-b4d6-7ddfbf914db0.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fa57ead4-5ea2-4211-b06e-22cf6d19b2bc.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6e2dd611-eae1-4484-b63d-43b7a84a5459.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8c247f4b-88dd-4fe3-ae09-b176025dbddd.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0b4b7e1d-df8b-4a71-b028-f1bd0774afee.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b0ba8fde-4faa-4f58-88b1-eab64a25361f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/13277e48-d3a2-4a67-8d08-f4d712341bdd.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7ed16f52-8b29-4cdb-8551-c6c2d26290a5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c552fc60-22b6-4371-bf16-f426e14969f3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/pdp/boxate-yoga-pants/gallery/gallery-override-6a73013c2d0d812c217975c6/f.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "S",
+            "detailIn": "12\" × 12\"",
+            "detailCm": "30 × 30 cm",
+            "available": true
+          },
+          {
+            "label": "M",
+            "detailIn": "18\" × 18\"",
+            "detailCm": "45 × 45 cm",
+            "available": true
+          },
+          {
+            "label": "L",
+            "detailIn": "24\" × 24\"",
+            "detailCm": "60 × 60 cm",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5e0b92b0-9c18-451c-bde7-610600147e2a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5fd8e0f2-56c7-406b-a385-fb8463d51922.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1cbaae19-e90f-4cc7-9f6e-9f6c39fb3b14.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3dae92bd-5e09-4947-9b30-c5713dfa91e3.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aayam-heart--ink-thread",
+        "name": "Ink Thread",
+        "swatch": "#27190B",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e94d368c-42f9-40ee-9143-7d0844660a98.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6674e59f-7396-4591-b1e5-1d57bde416c4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ee7670ee-3c7c-4bd7-a851-041324a5faa8.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/375ef30a-6bfe-4239-afc8-e9f0f5b8de7f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b77b31cc-9f4a-4a2e-abfe-e9fa6ed8b175.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/06a6e3a9-2dc3-4747-83e4-af012f02d548.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/215bd727-c817-4fce-9e09-9fc783206c11.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6ccaf5f8-d692-4cab-a652-d440b22f7816.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a8c81a6d-732d-4be5-9df9-78e8e5b4d501.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/58fbc2ef-fd8f-4ea8-97e8-1005753c1f18.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/49e6e1fe-c5a9-4e69-aec9-7bd0572fdb67.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/25f42c3a-311e-4acc-8c72-d5f01cbcd7a3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1fc0c8e1-9878-46a1-9fb3-e345290be1ab.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "S",
+            "detailIn": "12\" × 12\"",
+            "detailCm": "30 × 30 cm",
+            "available": true
+          },
+          {
+            "label": "M",
+            "detailIn": "18\" × 18\"",
+            "detailCm": "45 × 45 cm",
+            "available": true
+          },
+          {
+            "label": "L",
+            "detailIn": "24\" × 24\"",
+            "detailCm": "60 × 60 cm",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a8e4bc7a-90b4-4439-a0d9-ac9162690a17.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4064b69e-4d47-48df-b61f-c1eca29a577b.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4e89e119-aa11-4606-b514-e70e8e4ba54d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e7632895-dc83-40d5-a74c-e619def64159.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Anahata intention",
+        "body": "PLACEHOLDER: how the piece relates to the Heart Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p003",
+    "handle": "aayam-crown",
+    "title": "Aayam Wall Hanging · Crown",
+    "collection": "aayam",
+    "category": "Wall Hangings",
+    "chakra": "crown",
+    "summary": "PLACEHOLDER: one-line story for Aayam Wall Hanging · Crown. Replace with real product copy.",
+    "materialLine": "Hand-knotted *natural fibres*",
+    "price": 2699,
+    "priceTodo": true,
+    "tags": [],
+    "rating": null,
+    "createdAt": "2026-10-15",
+    "popularity": 74,
+    "bestseller": false,
+    "variants": [
+      {
+        "id": "aayam-crown--natural-jute",
+        "name": "Natural Jute",
+        "swatch": "#C8A97E",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/pdp/open-boxcut-pants/gallery/gallery-override-6abe77f2baf25d8e882f5234/Artboard%209%20(1).webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f026cb24-2edd-43d6-a023-9339d7b5c26d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/pdp/open-boxcut-pants/gallery/gallery-override-6abe77f2baf25d8e882f5234/MALE%20SHELL.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/beb78941-f71d-46ed-8a35-a4ad648d7b9d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/pdp/open-boxcut-pants/gallery/gallery-override-6abe77f2baf25d8e882f5234/5%20(3).webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0e97610e-891e-4450-9fb1-8d5331ee6fce.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/40d1544f-3327-4abf-8bc8-4eade94d7332.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/842ebb8e-a3e4-4b08-b925-2ad19a34e764.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1c3fffa2-83c8-4f82-8ed7-3f3949eaf7ba.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9d84acb3-5d39-4902-9ca8-c94bd17688e8.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/pdp/open-boxcut-pants/gallery/gallery-override-6abe77f2baf25d8e882f5234/FEMALE%20SHELL.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ef685606-2fbd-4756-8ed8-2581901adc3e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2ac03271-17dc-4896-8fb1-3e1c1e2da6d1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/71be7ce4-deb8-45d2-a2ab-fdca5c3d850a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/12ecb331-2992-4ff2-a1b8-06c818a21244.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "S",
+            "detailIn": "12\" × 12\"",
+            "detailCm": "30 × 30 cm",
+            "available": true
+          },
+          {
+            "label": "M",
+            "detailIn": "18\" × 18\"",
+            "detailCm": "45 × 45 cm",
+            "available": true
+          },
+          {
+            "label": "L",
+            "detailIn": "24\" × 24\"",
+            "detailCm": "60 × 60 cm",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9ad2cc30-8c72-404a-b915-ffdacd033671.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9190efb5-1924-4e54-b520-61ba2c47abe2.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4c2661a3-4edb-43d9-b73c-8694164c254d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/29a1a6b5-a106-43ab-80a3-8ce05f673c64.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aayam-crown--ink-thread",
+        "name": "Ink Thread",
+        "swatch": "#27190B",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/75821fc8-6bf1-4d86-ba13-7d9038dba82e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/849f66ab-93da-41a7-91f7-5b25117f16f9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/pdp/open-boxcut-pants/gallery/gallery-override-6abe77f0baf25d8e882f5233/MALE%20BLUE.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/56d428b7-ff0c-4680-892a-e7d7fc37a58c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ef6039f0-e827-4743-aaff-bf505aa2a9f9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/15a9d348-7cf6-4fa5-ab12-f3635c45d5c3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/523d798f-1320-41e3-b842-a93919c38c39.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9d0370f0-e8d1-436d-9e56-bc14348077a7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/98b5c731-8f1a-4601-bb72-6555ac316ac4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/pdp/open-boxcut-pants/gallery/gallery-override-6abe77f0baf25d8e882f5233/FEMALE%20BLUE.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/81cc22c5-05d1-4f9a-9ec9-47accd18e770.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/89a1b566-7ecd-49ed-ad31-f77fdae06a86.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c7abe6f4-1a27-42da-996d-3939c27314fd.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d1c6b01e-3c88-40cc-b2bf-7e7b03dd0df1.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "S",
+            "detailIn": "12\" × 12\"",
+            "detailCm": "30 × 30 cm",
+            "available": true
+          },
+          {
+            "label": "M",
+            "detailIn": "18\" × 18\"",
+            "detailCm": "45 × 45 cm",
+            "available": true
+          },
+          {
+            "label": "L",
+            "detailIn": "24\" × 24\"",
+            "detailCm": "60 × 60 cm",
+            "available": false
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/34f0ea35-7815-43b9-a212-7caf6e4bca09.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5f7d826f-9bc0-448b-8091-e9322e9688eb.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7744e929-813a-4679-9a5d-971a6da27a34.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/63e8a35a-0125-48c8-a872-e943be1cf3b0.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Sahasrara intention",
+        "body": "PLACEHOLDER: how the piece relates to the Crown Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p004",
+    "handle": "aaroh-sacral",
+    "title": "Aaroh Figurine · Sacral",
+    "collection": "aaroh",
+    "category": "Figurines",
+    "chakra": "sacral",
+    "summary": "PLACEHOLDER: one-line story for Aaroh Figurine · Sacral. Replace with real product copy.",
+    "materialLine": "Hand-shaped *clay*",
+    "price": 1499,
+    "priceTodo": true,
+    "tags": [
+      "firstTime"
+    ],
+    "rating": null,
+    "createdAt": "2026-09-22",
+    "popularity": 11,
+    "bestseller": true,
+    "variants": [
+      {
+        "id": "aaroh-sacral--terracotta",
+        "name": "Terracotta",
+        "swatch": "#B5643C",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/44388e72-dfd3-4edd-b594-c91aa56cc6d7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0c3afb96-54d3-465b-89e7-6d1ea6047f7a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1725f924-6914-4e3a-af67-ee507bf09d70.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/55b5522c-439f-4074-bec6-da7a424d57e1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4811d73f-0b3b-44c9-94e7-86be96b557a7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/67df74a4-9771-4f43-84e6-672c6f43ad5a.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4295dd12-f72a-4531-978b-33718a5cb892.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/cf13d547-4405-4b6f-b3a5-3ffa11f92798.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/519d79dd-0855-4e23-ab24-3be41beb9d1c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4753200f-ba90-4154-ab87-f3a757676ab1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/886a9ec2-cf15-4c2a-9d64-81973a179df7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9cb27aaf-0403-4c2f-b6d6-67cb01870213.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "6\" tall",
+            "detailCm": "15 cm tall",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/67df74a4-9771-4f43-84e6-672c6f43ad5a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1a116183-8c8a-487d-b07a-b0a90057477b.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/dee7cdfa-55ad-4eb1-8c04-04fd724ced94.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4806b4f1-dc84-4372-9fef-c2cc31303e4c.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aaroh-sacral--sand-clay",
+        "name": "Sand Clay",
+        "swatch": "#E4CFAF",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1ebb7b06-949f-4dd3-a5eb-c11c2ebf9ccc.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8a59e26b-b78f-47d9-900a-d882c86054ad.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b3675822-f993-4d1f-b441-8609cc6f9da8.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/12e2346b-202e-4a9e-894d-d6f89aa73417.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b588b528-3499-4f28-b175-c192698f8200.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/facab0fa-6502-479c-99ee-f0c5a1934647.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d37e98a7-a967-473a-9dff-aadb76344a83.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9b260567-d662-4749-ba2f-dc763d1bf670.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/62fcde94-5bab-4f55-a816-eb90147d3c56.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5cefc15a-3337-4e7c-9901-aefa15475911.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/012bc74c-2f41-44dc-8767-4f43a7674a1b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d7a4f237-69f7-4386-bc8a-a7a3dabe01e5.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "6\" tall",
+            "detailCm": "15 cm tall",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/facab0fa-6502-479c-99ee-f0c5a1934647.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8d3e7a7c-abdf-4f28-87f3-0d6012f1964d.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/406cb3ca-f677-4172-b746-ec584506ad38.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0508b398-e9ef-42af-9622-9b80735b3947.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Svadhisthana intention",
+        "body": "PLACEHOLDER: how the piece relates to the Sacral Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p005",
+    "handle": "aaroh-third-eye",
+    "title": "Aaroh Figurine · Third Eye",
+    "collection": "aaroh",
+    "category": "Figurines",
+    "chakra": "third-eye",
+    "summary": "PLACEHOLDER: one-line story for Aaroh Figurine · Third Eye. Replace with real product copy.",
+    "materialLine": "Hand-shaped *clay*",
+    "price": 1599,
+    "priceTodo": true,
+    "tags": [],
+    "rating": null,
+    "createdAt": "2026-08-02",
+    "popularity": 48,
+    "bestseller": false,
+    "variants": [
+      {
+        "id": "aaroh-third-eye--terracotta",
+        "name": "Terracotta",
+        "swatch": "#B5643C",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6ee66c07-d663-4cea-8fe2-6af806fe25b0.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f5f1559b-f40f-475f-8774-80bdb4e3fcc7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d1471ee6-f5a4-449b-95d5-2e7ec7910c17.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f1b187f6-d438-4a21-a9c3-0bbdc079b153.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8e3298d3-b369-41cd-b1e8-082e6ba21a87.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e0f70b32-5070-4597-8784-a755c8d346e0.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/39daad8f-ce56-4a8a-a418-719783424c87.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f6f4b414-3637-4707-8892-dd840ba9c7a8.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a568d14e-e45a-4be6-b08d-fabc48aa43ff.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/26969606-923e-4f76-89b0-f2042503b634.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f3e0f080-3cb4-4e74-8f29-4ee4fa17b336.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/eab3598c-8a90-4010-a3ec-47ffea2a1615.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "6\" tall",
+            "detailCm": "15 cm tall",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ea2269bc-461b-455c-bc38-eb710d9043a2.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b407dd73-26ab-4a59-9370-f4a70c76f2d0.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fe55f9b0-d583-434f-815d-89b043a6b3f5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e349c294-250a-4627-8458-694c8e1c3d24.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aaroh-third-eye--sand-clay",
+        "name": "Sand Clay",
+        "swatch": "#E4CFAF",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c5576c1c-b413-44ce-9d13-b68d3c5adfe9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f6ac09ef-ddb0-410d-8891-e176683229d4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9367d51a-5492-420d-b8dc-2d7d0db69e54.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/148a0a93-d2e9-44bc-9247-ec70a17f1177.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f0a29925-2fc7-47bf-acf1-a3bd1bfb9664.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f9a66f6f-7305-41c5-b2b9-22644948f243.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fb103ed6-df01-41d9-bd64-cfad1ac7ac7a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fcba1f3b-d0d6-47f3-9468-4640adbf0cf4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/cffd0c73-75f5-4dd4-8fd2-0e4aeea083a5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/23382f94-6e7d-4b72-beb9-1fb37d52a3ce.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b753ca94-a27b-4a68-bff6-3d2fcad7e3d3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7c15e940-3adf-4f44-a6b4-b2817cf59423.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "6\" tall",
+            "detailCm": "15 cm tall",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7c15e940-3adf-4f44-a6b4-b2817cf59423.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/857b7723-3441-494c-a655-abba94d4ab00.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ba3c9f61-b726-429c-9e63-0989c0927eb1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/78c8e701-98ee-4567-870d-5d6fc896f9d7.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Ajna intention",
+        "body": "PLACEHOLDER: how the piece relates to the Third Eye Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p006",
+    "handle": "aaroh-crown",
+    "title": "Aaroh Figurine · Crown",
+    "collection": "aaroh",
+    "category": "Figurines",
+    "chakra": "crown",
+    "summary": "PLACEHOLDER: one-line story for Aaroh Figurine · Crown. Replace with real product copy.",
+    "materialLine": "Hand-shaped *clay*",
+    "price": 1699,
+    "priceTodo": true,
+    "tags": [
+      "restocked"
+    ],
+    "rating": null,
+    "createdAt": "2026-07-09",
+    "popularity": 85,
+    "bestseller": false,
+    "variants": [
+      {
+        "id": "aaroh-crown--terracotta",
+        "name": "Terracotta",
+        "swatch": "#B5643C",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/30d08f4d-c206-40a4-b6c8-7f7af934d2f8.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/48e8eb6b-8a11-459f-8a7e-04c2587fd51e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6d2a91e7-b898-4562-a043-7d13f8e54862.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/dfd45d64-02e8-4a29-9e5b-dcd4ca0f6a05.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2d54f9d0-d1ec-4497-9772-09bd26ea7d55.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/af268c94-0b69-4b34-b546-d4716309592c.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/28ed2e49-a1be-46f4-b5a2-f8ebb6f0bc3e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/050b158d-36bc-4094-944f-346d7b68dbb2.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a4f101d3-8c35-46f4-9cc7-dcdb69f8f0ef.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d2609dfc-dfe3-4524-98e5-e2b174883c29.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4b0c7781-4982-419b-9187-50338a197756.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/db9cd7ed-dc7f-4c4d-a4ba-b31e3530acb3.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "6\" tall",
+            "detailCm": "15 cm tall",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b616f854-99f2-435f-b1fe-c7df389d511f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/310bb828-52e1-4cdb-9e2c-6ce0382bf227.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/87a0967c-1eb3-4882-aeff-ddcf6b088a4f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8916505b-2f8a-497f-a57e-e9d7c0642163.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aaroh-crown--sand-clay",
+        "name": "Sand Clay",
+        "swatch": "#E4CFAF",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ccd8a0b5-8899-40de-aedc-727f0c258db8.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f01816b9-1631-4096-89dc-3532ce2f98e8.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ae401c19-ac7b-4f8a-929a-cdfb6405f457.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/546a364c-bd9f-481c-bc84-795510ceb030.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b3d5ee52-89d1-468f-8c2d-c411d3e8ece8.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/132eac1f-3c77-4698-9458-3fa43fcb594c.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/06ec2589-99ec-4c26-a43b-92de2c9d6ef3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a9c98eee-acfd-4553-9c6a-9bd5907b964e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/01057763-9a5f-4ab5-8fca-08c00bd504fd.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d737cc35-95a6-410c-ac25-3089e2ed3e57.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/dc047ec8-586e-4da7-901b-2e878d3dd635.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e1dfe9c5-a902-4054-928c-8f93f4aec11c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/80498e75-fd51-42c6-986c-8b651c80fd2d.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "6\" tall",
+            "detailCm": "15 cm tall",
+            "available": false
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/41350fd6-9a82-46e5-93c7-76b484587946.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3023129e-a476-4916-88e2-01a55af87676.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0aa7fbbe-c721-47c4-8349-935128afc9a7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9452e4c4-481b-4182-b824-cd33acd2bf24.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Sahasrara intention",
+        "body": "PLACEHOLDER: how the piece relates to the Crown Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p007",
+    "handle": "aatman-kunda-solar-plexus",
+    "title": "Aatman Kunda Earrings · Solar Plexus",
+    "collection": "aatman-kunda",
+    "category": "Wood Earrings",
+    "chakra": "solar-plexus",
+    "summary": "PLACEHOLDER: one-line story for Aatman Kunda Wood Earring · Solar Plexus. Replace with real product copy.",
+    "materialLine": "Hand-carved *wood*",
+    "price": 899,
+    "priceTodo": true,
+    "tags": [
+      "new",
+      "gift"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-16",
+    "popularity": 22,
+    "bestseller": true,
+    "variants": [
+      {
+        "id": "aatman-kunda-solar-plexus--natural-wood",
+        "name": "Natural Wood",
+        "swatch": "#B98A5A",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f5e1bc4f-a0b1-4531-94b5-6fb4469ebc4e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/dd9f4e39-929b-4f3d-aeaa-e908309d1b9c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0b60f440-9dd8-4cce-bb68-ca6cc0622317.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8b6edc11-c1a1-4106-9fa2-e0ffc7f5a2af.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5ab78366-e48a-4e77-b1fd-77fc899ac463.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/86397b9e-9479-4bf6-824f-9b32e46bdd6d.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fe0047f8-a7cc-4031-8468-022915aa999e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b5e000ff-e790-4b87-bab4-5bfb0df32d42.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ac25d9a5-f6f4-4951-af86-1978a80f5a8a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/99fb2c56-fd45-4fb9-9b02-d7788026d6ba.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/805d0590-3f08-497b-8c77-1d2ccda8e425.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3c1d64df-681c-4019-b6ba-272a54769d0e.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "2\" drop",
+            "detailCm": "5 cm drop",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f1919e19-ca71-4e0f-901b-0ccecc82a620.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9a589a38-77c3-4338-a25a-8f3d3ef19ec2.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7b1dad2e-6529-434f-8acf-d85f1fbe74eb.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/01236596-8506-41d3-be44-967f459bb3cc.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aatman-kunda-solar-plexus--walnut",
+        "name": "Walnut",
+        "swatch": "#5C3B22",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e8a5094f-b282-414f-851c-611649e5e0af.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2465fd4c-ad56-4b66-a16b-0900f5c08221.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b659d6db-4f38-42ff-9e29-67a526a508ea.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/613be2ca-fe77-4343-bf41-1aad408bf783.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0b86f1c6-8eb9-4a7e-90a9-9cd12905f979.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/012b4e72-6101-4561-a26e-f5e9adce0707.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ecc60847-ec35-4fbf-a4ea-1112488bbf51.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/87547dd9-7fc8-462d-bd79-80ddbdb0777b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e964b4dd-3e07-4fd4-98ad-33e1689a418f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/cadd8d0f-a8f9-49cb-a94c-c6bc3860b5f0.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/85e7d0d2-d265-4ac6-990e-1a6267c16763.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/79733070-d825-419f-a556-efae9c9ddc1e.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "2\" drop",
+            "detailCm": "5 cm drop",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3b721085-a927-4f4c-b6b7-31fc096e2e23.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f728ac7a-422e-4a70-969c-cd8a68f59a49.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/dfbc573e-e1ee-4a4f-b3fe-7d387ecebfe4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/91b95f16-d36f-432c-8cbc-e50b208113e9.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Manipura intention",
+        "body": "PLACEHOLDER: how the piece relates to the Solar Plexus Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p008",
+    "handle": "aatman-kunda-throat",
+    "title": "Aatman Kunda Earrings · Throat",
+    "collection": "aatman-kunda",
+    "category": "Wood Earrings",
+    "chakra": "throat",
+    "summary": "PLACEHOLDER: one-line story for Aatman Kunda Wood Earring · Throat. Replace with real product copy.",
+    "materialLine": "Hand-carved *wood*",
+    "price": 999,
+    "priceTodo": true,
+    "tags": [],
+    "rating": null,
+    "createdAt": "2026-05-23",
+    "popularity": 59,
+    "bestseller": false,
+    "variants": [
+      {
+        "id": "aatman-kunda-throat--natural-wood",
+        "name": "Natural Wood",
+        "swatch": "#B98A5A",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/288a6f6b-1e69-4e80-8389-95bcb5fd68f5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/21e2fa68-4ecf-4be2-9424-c16d5989d0a3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9be75166-798d-4f50-a2b8-02775070d67c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1baa114f-12ef-4b85-9ce2-29d9e28da902.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5614d16b-854d-4aac-a17a-1c04004b5673.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4ee2578e-7b2a-4159-b3c0-2e8b2ecf8853.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/490722b5-c10f-4609-b8c2-3c4fe636cbc2.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/656fb14f-9585-4a6f-a186-0cb00e7189cc.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/88205e8b-712c-4182-99b9-9512703de33b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/18b6b9af-f1a8-47bf-9386-ac0fd7a78711.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/47baa8d4-4371-4394-99d7-e4d28f428aef.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/eeff0c54-83aa-493f-a70d-985d98f316a5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b594e22d-3e18-4600-8b45-2475ea4ba5ab.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/695505c0-dc2e-46ab-9dcf-f5f6aac17fa0.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "2\" drop",
+            "detailCm": "5 cm drop",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7cc806c7-bc24-4521-983b-ffd0e081632f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/986e80da-4334-4b81-ab77-96dd1abc6183.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5715f585-d08d-4674-803e-1cb5df0c72eb.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fbcbc3b4-6e5c-463c-ac65-fc23722d073e.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aatman-kunda-throat--walnut",
+        "name": "Walnut",
+        "swatch": "#5C3B22",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c5cd6ed6-070d-45a8-8849-917d837fdbce.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/98950b1b-96a2-48f5-9d2f-ac86c6f7b45c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4b2ab418-eac6-495a-9c5e-f18d66d1f54e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bc6ea253-6a16-4a55-915e-e8f0700bb3ac.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f4af4d76-ae60-48a5-8b4c-eb202f882ea9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/900f3bac-e8d9-4f14-a397-ec9a56703793.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fd298216-9567-4425-bedc-e93e65858ceb.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b8b87356-9bd3-4008-a897-37cf09900f23.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/11c0ae86-2ab7-410d-a526-2baa7cb333e7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/138ba98f-e7c1-4c6f-9c3f-68c01e9de674.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/89e91a9c-85b3-4e57-8f99-2367dd3f0194.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1f26a086-1e8b-48c7-ab13-e497b45a4e01.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6878d4d0-d3ff-449a-a71c-7e6f0821231c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e8ff310e-aee7-49fe-b0ff-2ac5457e5e19.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "2\" drop",
+            "detailCm": "5 cm drop",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7047b0e9-32fe-42d6-874f-d13061ee28b2.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/90949746-8d5e-4e66-b7cd-a8192a40a79f.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0aa9f534-65b5-4640-9f16-f88f5fa86c3a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f9effe84-474b-4c5c-8389-fd2c249a1ade.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Vishuddha intention",
+        "body": "PLACEHOLDER: how the piece relates to the Throat Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p009",
+    "handle": "aatman-kunda-root",
+    "title": "Aatman Kunda Earrings · Root",
+    "collection": "aatman-kunda",
+    "category": "Wood Earrings",
+    "chakra": "root",
+    "summary": "PLACEHOLDER: one-line story for Aatman Kunda Wood Earring · Root. Replace with real product copy.",
+    "materialLine": "Hand-carved *wood*",
+    "price": 1099,
+    "priceTodo": true,
+    "tags": [
+      "limited"
+    ],
+    "rating": null,
+    "createdAt": "2026-04-03",
+    "popularity": 96,
+    "bestseller": false,
+    "variants": [
+      {
+        "id": "aatman-kunda-root--natural-wood",
+        "name": "Natural Wood",
+        "swatch": "#B98A5A",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/cd3bd0b8-8793-4182-8fb3-cc4afc467c2b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a3689d93-1bfd-4608-9f64-50890899c804.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/82c4a472-245b-43fd-97a6-57492c52356c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/feb2ab46-6743-4237-b5d5-e154434b6491.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/86460ae4-206e-4089-a260-500537824638.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/afca126b-14b5-4d61-9050-75110baf94fe.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5533113e-03cf-40a5-94aa-ef817938a2bd.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6500baba-4f6b-4de1-b40e-0103b811d420.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e647542e-7fe0-4e91-9a80-78e10ababdcd.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/260a685c-7c44-4bf4-9ef3-4edba2bc9536.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a803f716-ccac-4a72-85d6-5854b48cf2ef.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/aff85790-573b-418e-8802-9548ae57ea8d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f72a4aeb-4433-49cc-94c5-9d018e6fb2d5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/278311ad-30bd-433c-a20d-a384f2bc7ff0.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/60db9261-d84b-4350-97f4-35f3f23d6c73.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f28011e7-1879-47c6-bd57-d10f2fb3e950.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/72a69c8f-073e-49d2-ae16-d5764227a9a3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/597cb1fe-5954-4b06-902c-4a92d4e020ca.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "2\" drop",
+            "detailCm": "5 cm drop",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/6acdf881eda4ec657acbb5e1/full-1792073459693.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/6acdf881eda4ec657acbb5e1/half-1792073452773.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/6acdf881eda4ec657acbb5e1/half-1792073485711.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/6acdf881eda4ec657acbb5e1/full-1792073493749.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aatman-kunda-root--walnut",
+        "name": "Walnut",
+        "swatch": "#5C3B22",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6def3632-b732-4832-87b3-0b5e1abda5c6.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9c690e07-bf61-4f53-883e-1283357a5e80.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/595d4828-8b7b-4a49-9f02-d9c1228442e2.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a83d0c78-b1e7-4605-91f4-b860e0909886.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/95b0a1d3-4224-4acd-813f-b9ad88f2c077.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9bf53c0b-633b-41e0-8ee6-0fc7b61a65b5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/506d1db6-ecad-41b6-9c9b-ff7f0da72434.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/95ee4425-71bb-4f3e-95ec-5367fe93919e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7883b09a-b11f-4b7d-8048-b34af9f97217.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/64ec2a08-7573-434f-bec6-52d9a6ef8bfb.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f27a7df2-00e7-42e0-9ae8-e96b9ab45bf0.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2466f4fe-4f05-40fc-b262-3c3bde1e6b7b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4adc873c-57df-417a-accd-a5993b761bb2.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4f2b7836-9203-4967-9566-68d7917bbe57.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/39bf169b-f26f-40fe-bb56-aa740f4c8225.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/707268ff-b91d-4cf4-aa0a-dea0cd526c78.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/585eb422-d44f-495f-b263-69511508468a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/19bcba8d-686e-4121-b3b2-8a50a2a0f549.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "2\" drop",
+            "detailCm": "5 cm drop",
+            "available": false
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/6acdf8a2eda4ec657acbb6b8/half-1792073526015.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/6acdf8a2eda4ec657acbb6b8/full-1792073532114.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/6acdf8a2eda4ec657acbb6b8/half-1792073552805.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/6acdf8a2eda4ec657acbb6b8/full-1792073560216.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Muladhara intention",
+        "body": "PLACEHOLDER: how the piece relates to the Root Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p010",
+    "handle": "aabhas-heart",
+    "title": "Aabhas Bag Charm · Heart",
+    "collection": "aabhas",
+    "category": "Bag Charms",
+    "chakra": "heart",
+    "summary": "PLACEHOLDER: one-line story for Aabhas Bag Charm · Heart. Replace with real product copy.",
+    "materialLine": "Hand-strung *beads*",
+    "price": 699,
+    "priceTodo": true,
+    "tags": [
+      "new"
+    ],
+    "rating": null,
+    "createdAt": "2026-03-10",
+    "popularity": 33,
+    "bestseller": true,
+    "variants": [
+      {
+        "id": "aabhas-heart--gold-tone",
+        "name": "Gold Tone",
+        "swatch": "#BD9958",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/91b557f8-87bd-4f17-bd2b-0f2ebd14f889.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3a84aadf-8131-4852-abdf-300a45b86b44.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/368e2fd2-ad7c-4dbb-810d-0ccaab7b0785.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4bf1b38c-db36-4143-badb-ff5eb3847ab4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/610a1b26-319d-4abf-9cb5-665021167905.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c876fcca-f696-4464-9a13-eeb922eb056f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2e6f1412-9900-41c5-a6bb-3d74878b5a53.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/07b93313-36f8-4990-b1e8-39978b5eb718.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/94a8d303-1dbc-4e50-a14e-6effc40bd4c4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7bb877f2-27f3-4965-89bc-a521959b3d90.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7a27c589-69d8-4758-90e1-065824a7298f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a9a95774-d006-4d1d-9b03-1712a095f691.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ac614fc3-0f48-4d00-9918-797f562ec807.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "4\" long",
+            "detailCm": "10 cm long",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1801bf50-45e6-4928-9fdd-10ce2898e4c1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/06dfbd28-8466-4339-8913-4a6ca07eb750.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5f3aabed-01bc-4b7a-96ab-1237f0400859.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/97a31944-4ad2-4d70-9537-2ce98bbd4330.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aabhas-heart--sand-bead",
+        "name": "Sand Bead",
+        "swatch": "#F5E6D3",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/eccaa0c9-4772-4d59-b5c4-648053d32604.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d766718e-79ff-4a82-8ff8-951e5e8def58.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/354d7722-1f08-48ce-9131-9fc6a24261c4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9fce7408-86dc-485f-b52b-55e8a6a388f0.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1b6c2795-0224-41fb-af33-4735d47a135c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/570a2926-e3b5-4993-91a4-313862dc68cd.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/167196eb-8deb-4b62-994e-e23b48a8e04b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/753b2a38-5d35-4668-bb23-9b0ae32c25f5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/af7b2f51-7629-4e81-a7bb-d1b8d29f95f3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ff6f555c-0030-4032-adf7-2b64fcce1189.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/90bf7273-c695-4c71-b2c7-436300f56cf3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/510cc664-c1fa-432a-bd24-372a5a94ed41.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/556597db-aa53-4cae-8ea0-076a88da9be8.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "4\" long",
+            "detailCm": "10 cm long",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/166031f3-fdc3-4788-9172-7aafcd64ec2a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4a2ec0c2-f182-469d-b397-7c497cd8de69.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1e20bbd7-e61f-4895-b03e-b24ea74ef511.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7a24c236-1d6e-4998-859a-bf8040226b10.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Anahata intention",
+        "body": "PLACEHOLDER: how the piece relates to the Heart Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p011",
+    "handle": "aabhas-sacral",
+    "title": "Aabhas Bag Charm · Sacral",
+    "collection": "aabhas",
+    "category": "Bag Charms",
+    "chakra": "sacral",
+    "summary": "PLACEHOLDER: one-line story for Aabhas Bag Charm · Sacral. Replace with real product copy.",
+    "materialLine": "Hand-strung *beads*",
+    "price": 799,
+    "priceTodo": true,
+    "tags": [
+      "limited"
+    ],
+    "rating": null,
+    "createdAt": "2026-02-17",
+    "popularity": 70,
+    "bestseller": false,
+    "variants": [
+      {
+        "id": "aabhas-sacral--gold-tone",
+        "name": "Gold Tone",
+        "swatch": "#BD9958",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7079e3be-c836-4f2e-9341-a495fbe12d51.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9b396b78-6973-4ae3-a17e-0cb5847411c9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4b33c340-9f5f-48b5-8246-c9339d719dd6.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7c89bc27-753d-4f5a-a9fe-3fcac0b99552.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/596d80d0-aba0-4b7e-8794-2ce489442229.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1c01658d-f56d-4696-8491-d3f5b2c33835.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4e5157be-6b00-4af7-9775-8b83f87accb6.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bf12c130-4b84-4ddd-8121-9737d7efdfc1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d3a0add3-ef0c-4338-a15e-28d3d88c2adb.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/428e5b6a-4960-4e84-9c1e-b7fa336922de.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d507ef6f-63ae-4245-94c8-c918984bcc87.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/17c65562-df22-42d9-b254-3a9d07bb2ead.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0f905abd-370b-47eb-9f7d-20931fa4f0b8.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/37cec53f-51a7-42ff-933c-1b2803ef67f9.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "4\" long",
+            "detailCm": "10 cm long",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3f025c6b-7fac-4f55-8247-e91d547e62c1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9b2fb3d6-ca34-4b55-9c4d-e7c1228235e4.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/baadefe0-1c69-4a2e-9e74-7ecaf8c59f1e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/543f73a6-c0f7-4611-b589-e96e5e3316ce.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aabhas-sacral--sand-bead",
+        "name": "Sand Bead",
+        "swatch": "#F5E6D3",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f062992d-a201-4fd7-afca-6245ff0d3f17.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3cb86801-b519-45c1-8aa1-fe027ea6585c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/225f1fc5-b524-4014-b974-05f8df7d2e73.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/78bc9563-a84a-48c2-8ba3-1763e4522d43.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e2b003b7-0233-493d-8a89-9d8dc86c0cf5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ac27f852-479a-4575-8119-3fc0f68a5cef.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/cdfaae16-a191-4724-8b08-288ea7df662d.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2948877e-9de2-43a3-b3d3-c336f543ca63.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ee67eb6e-a722-48d8-8c7f-373d0105e3a7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1a2934fa-5a48-4043-b606-ccc9d8e6a682.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4a75a651-cb64-4079-b1bd-0a9a68d844f5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/37e040aa-9883-476e-81e0-cffbd1456953.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d3217e66-23b8-4b3e-a463-5707d08e8535.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9fbd8cff-4d99-4262-8884-78ce6ab3f051.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/aedd0035-aa16-4155-aa90-5a9471a30509.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "4\" long",
+            "detailCm": "10 cm long",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/03d47b62-4116-471e-8d54-ff9261d93e7a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/81805176-5a18-404a-b579-f314ef1c851f.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/cc7544c7-ce01-4be5-8808-c4c34cd8eea7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/da960af6-2d98-4e1c-a67c-8cc1d250225e.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Svadhisthana intention",
+        "body": "PLACEHOLDER: how the piece relates to the Sacral Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p012",
+    "handle": "aabhas-throat",
+    "title": "Aabhas Bag Charm · Throat",
+    "collection": "aabhas",
+    "category": "Bag Charms",
+    "chakra": "throat",
+    "summary": "PLACEHOLDER: one-line story for Aabhas Bag Charm · Throat. Replace with real product copy.",
+    "materialLine": "Hand-strung *beads*",
+    "price": 899,
+    "priceTodo": true,
+    "tags": [],
+    "rating": null,
+    "createdAt": "2026-12-24",
+    "popularity": 7,
+    "bestseller": false,
+    "variants": [
+      {
+        "id": "aabhas-throat--gold-tone",
+        "name": "Gold Tone",
+        "swatch": "#BD9958",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/16e4929f-706f-448a-ae36-6f560d5a4f98.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f56f2c98-6ac7-4130-9d64-9c21b618fd6e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/77fb9fad-ba00-48e6-86f7-f172fbe5609f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/31ff4c65-8d38-4196-9a9e-809967c9d048.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e8d4d3a0-b91c-48ab-a410-2797eb2a194d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9492a108-a43d-4721-8aec-879819c28731.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f53169d8-2040-42ad-b4b0-7253f2ccf6aa.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e88372de-1653-4cb9-8e4c-cdb443068ca5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b49f98f2-2081-45f8-aaaa-3a1cda495b58.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a1eb96fb-683b-47b1-b91d-45412eb27db7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/91eeea7c-0406-48e7-839f-ebf0c2208064.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7d17fd13-b106-4bbd-ba20-793041cdc3d3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4af00f08-8a5b-4f69-96cc-255f7cf2efe3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b405dd6c-1a9a-4248-8da0-6e4265df7d08.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "4\" long",
+            "detailCm": "10 cm long",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0f31c6f4-888e-4ac2-98c0-2723ae7f991a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7dd581ae-48b4-480f-ad8d-e1c1cc6e38ea.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/68dfe807-ecec-4afe-8e99-6493a99ce3dc.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/665d8707-e684-4a6a-8782-1fc1be122a8d.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aabhas-throat--sand-bead",
+        "name": "Sand Bead",
+        "swatch": "#F5E6D3",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f32f0fa6-14f6-4d32-a394-01ea536c05f6.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3608c962-93dd-401b-b51b-88c97e24a8a0.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/975ba956-a055-445a-9cba-0799d2a98c06.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5938b181-de19-45b3-a359-cd36b7762a7c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9e9101b7-582f-46d1-96d1-6a90dd55859c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d53c2314-5507-419f-9f78-28ea0716a3a5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c85d6b95-2e8b-4470-9950-3113e6f30ceb.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b7827584-628f-43d7-936a-48477f23958f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6aa394f5-faec-4c65-9079-acd777e41146.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ef287bd7-7cc9-4234-885a-e4eba12a8cb3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bbb921e8-7e72-41c6-8459-09dc14e2e414.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d981f61c-045f-4c1b-b4a3-c45210ea53d7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/28872dbd-9f49-42c8-b853-0c38182a04b1.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "4\" long",
+            "detailCm": "10 cm long",
+            "available": false
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e1991dd5-34db-4ae5-a36e-6d977f1445a4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/00413b4d-6dee-4242-be19-f8a054a49da8.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f59f8b54-3eb4-45ba-b47c-7669003b4d2c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/857b16ba-8625-4a84-a406-9ded13ea2b3b.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Vishuddha intention",
+        "body": "PLACEHOLDER: how the piece relates to the Throat Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p013",
+    "handle": "aakaant-root",
+    "title": "Aakaant Mug · Root",
+    "collection": "aakaant",
+    "category": "Mugs",
+    "chakra": "root",
+    "summary": "PLACEHOLDER: one-line story for Aakaant Mug · Root. Replace with real product copy.",
+    "materialLine": "Hand-thrown *ceramic*",
+    "price": 999,
+    "priceTodo": true,
+    "tags": [
+      "firstTime"
+    ],
+    "rating": null,
+    "createdAt": "2026-11-04",
+    "popularity": 44,
+    "bestseller": true,
+    "variants": [
+      {
+        "id": "aakaant-root--matte-sand",
+        "name": "Matte Sand",
+        "swatch": "#E8D7BD",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/cae5aa9f-b9e5-4fef-a877-cd750953e34f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7a0c626f-448b-4a67-87c7-73c8e66de952.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ef3cec20-9b89-49b6-872a-1be5b4e7da19.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b5d1103f-1c8c-4401-83d2-b9d311e4555f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ba29b4e3-34ec-4c88-89ea-bf2cab9eef06.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6a18fdae-8e38-4db6-9674-524879d3377a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/31c227d3-258e-4b0f-904e-3d9f668c9c22.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b62641a5-6d72-403f-83eb-287866351848.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a564bdfe-936b-41bd-8f12-c1a857c040eb.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4da99baf-47ea-49ac-bb22-b042e5390163.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d20a6e38-5a5c-4035-b54d-2be05c393819.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6d42057a-8f56-47ed-bf50-46c2aaec8912.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ef8a3f95-830d-4fd2-8c1e-472acb17f06c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/49a21889-56fe-43c5-a778-9e0c263b8fe3.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "250 ml",
+            "detailIn": "3.5\" tall",
+            "detailCm": "9 cm tall",
+            "available": true
+          },
+          {
+            "label": "350 ml",
+            "detailIn": "4\" tall",
+            "detailCm": "10 cm tall",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1fa7a1ef-f414-4f10-b969-301b1ee158d2.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/14cbc578-de14-4ca4-ba4d-1620e8869b64.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8d6d300b-026e-4b81-9a2a-db2267e0c3a3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/65b28827-15b6-4f10-9ac6-3421ead9af85.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aakaant-root--glazed-ink",
+        "name": "Glazed Ink",
+        "swatch": "#2E2216",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8600a0de-fd06-426d-b3ce-fd5e7d24a22f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/68b8c26e-b6c5-4719-9608-12666feee252.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7719acff-8b6f-4b0e-b2c6-948e6b70a885.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1079fffb-7b41-4a56-a08a-d33d431ae1e9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/40ab4c3b-fcfc-43ac-94aa-2b3e233ae485.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3ee35bbf-cfb0-4e8d-9d1c-6238cea5a6c2.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/48cb3548-294c-4c86-999e-a0ee4a016add.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fa9d6b0e-acfe-40c9-81e8-8286d2f0e7fb.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a06ba011-99a9-473e-a6f1-7f5b3c67b233.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4878eefb-dabc-49ff-8f35-59bfa09f4e29.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/239c35c5-2611-4e89-ae1b-fa36d41d6d77.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d6d439af-ae08-4a10-8e4d-3aa067b3d250.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/592cb8e0-cc2c-4256-86be-eb2175ddfe4a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e7fea042-6781-4618-80c9-b6248bd57954.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "250 ml",
+            "detailIn": "3.5\" tall",
+            "detailCm": "9 cm tall",
+            "available": true
+          },
+          {
+            "label": "350 ml",
+            "detailIn": "4\" tall",
+            "detailCm": "10 cm tall",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a08b368c-7415-4760-9e9b-475af4f71bbd.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c1a3c99b-c15d-4306-bc27-262d638a7fe1.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7ddf8f04-622e-4aa3-8107-f1d96851b154.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/033acc34-8c99-4ca7-b745-9b1a97580d1f.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Muladhara intention",
+        "body": "PLACEHOLDER: how the piece relates to the Root Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p014",
+    "handle": "aakaant-solar-plexus",
+    "title": "Aakaant Mug · Solar Plexus",
+    "collection": "aakaant",
+    "category": "Mugs",
+    "chakra": "solar-plexus",
+    "summary": "PLACEHOLDER: one-line story for Aakaant Mug · Solar Plexus. Replace with real product copy.",
+    "materialLine": "Hand-thrown *ceramic*",
+    "price": 1099,
+    "priceTodo": true,
+    "tags": [],
+    "rating": null,
+    "createdAt": "2026-10-11",
+    "popularity": 81,
+    "bestseller": false,
+    "variants": [
+      {
+        "id": "aakaant-solar-plexus--matte-sand",
+        "name": "Matte Sand",
+        "swatch": "#E8D7BD",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/47e521ac-fb8b-43ca-8e29-1460b905ac2f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e1b846d3-bbdd-4666-a8cc-bdc14ad62881.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9a4da7c2-c68b-440e-bc93-0c3dd8371045.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f0af1b09-d96c-4143-afa4-9732e69fac4b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4029e4dd-e1c0-4c56-91d1-9b81122de9ce.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a17534f8-8cdd-4abf-9d22-c5ef2c94f05f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f81949fa-4513-49ab-9245-0352f709aeaf.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/26d21af9-7509-4602-9113-cc45d06dcfc6.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b1c574ab-5046-48fa-b3a1-ea01e9afcfdc.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/89eb171a-0ced-4e80-94db-8da0d8c2e8e9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b71b68dd-883b-461b-8ea8-aca55fd19ac4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9ff4af2d-f2c1-4a4d-a039-d316ab0de644.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d96e5068-be22-4988-bacd-8fc8ca706571.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3526ec72-1fc8-4e32-a1b4-dd912dd8b217.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7f68ddf2-25e0-4e5c-ab2d-e0f222d3e295.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "250 ml",
+            "detailIn": "3.5\" tall",
+            "detailCm": "9 cm tall",
+            "available": true
+          },
+          {
+            "label": "350 ml",
+            "detailIn": "4\" tall",
+            "detailCm": "10 cm tall",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1b7935a6-69da-4ce8-8b9f-9522614531f9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5b544a01-357b-4ace-95c1-b2a8c583d6d7.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3f5c3c1a-c3e9-49bf-a9b6-2a47c9ece648.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9d3b4e30-73a3-40ee-bd42-e73cc2ddbf7d.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aakaant-solar-plexus--glazed-ink",
+        "name": "Glazed Ink",
+        "swatch": "#2E2216",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1295c115-3fb5-4c03-90a8-0e6dbeeb9fee.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/34c6d44d-2881-4880-b926-d26d168b8cb6.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6256fdd7-a5d7-491a-97fe-8a37099e1980.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a34b66e1-6e5c-4807-8d92-32dd0429ac56.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bf5421bf-cbf0-445c-a5a0-29b26cbb2d3c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/afb55da0-8237-4891-aac7-03d79f91cded.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/52e3144a-ab4e-4582-b9a6-c323c6e0beb1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f046773d-52d3-451c-80f2-c26c77d57833.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/879a9c69-8afd-4ea3-ac54-9060fccd115d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/23a75904-d202-4b31-b06f-ff17d97dd0a8.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/562d8881-86c0-4c8e-9d51-a1338d69f30d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/72033f21-4ccb-477a-af2c-cf2435b5dcc4.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "250 ml",
+            "detailIn": "3.5\" tall",
+            "detailCm": "9 cm tall",
+            "available": true
+          },
+          {
+            "label": "350 ml",
+            "detailIn": "4\" tall",
+            "detailCm": "10 cm tall",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ffb23bc6-16b6-46e4-8a33-40c3c0c131f0.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/689d65f4-1783-4895-aef1-925c5f9a682e.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9dc1eae6-296c-4e33-ba95-dfd7fd344241.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3608aa47-a038-49ed-9544-f12d974a8607.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Manipura intention",
+        "body": "PLACEHOLDER: how the piece relates to the Solar Plexus Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p015",
+    "handle": "aakaant-heart",
+    "title": "Aakaant Mug · Heart",
+    "collection": "aakaant",
+    "category": "Mugs",
+    "chakra": "heart",
+    "summary": "PLACEHOLDER: one-line story for Aakaant Mug · Heart. Replace with real product copy.",
+    "materialLine": "Hand-thrown *ceramic*",
+    "price": 1199,
+    "priceTodo": true,
+    "tags": [
+      "restocked"
+    ],
+    "rating": null,
+    "createdAt": "2026-09-18",
+    "popularity": 18,
+    "bestseller": false,
+    "variants": [
+      {
+        "id": "aakaant-heart--matte-sand",
+        "name": "Matte Sand",
+        "swatch": "#E8D7BD",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/37e29749-bacd-471a-8c42-78d6cf4e6825.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/dff1d72e-e7b2-4a3d-8af0-33a036f727b3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/780e6a16-15a3-4bbc-a961-d86e883f95ae.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f3037577-f5a3-4c81-b0c0-cba2834f189e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2b09922b-25b5-4d95-95cd-731525b773e3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ad7d3a0f-df66-4daa-a969-5d4ff0d4924e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bd4a97cb-d5b8-4ca8-84ed-f33f86395bf3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/24121605-0c25-4afc-bcc7-556f0634ba2b.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/155b4531-7cf0-4493-9cee-4ab867bc7f6b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b332cf1c-1212-4f94-ac3b-fed42f033b08.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/47c028ee-c595-459c-a10f-733f8e49906e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/dca73b06-cd1b-45fd-9536-a5a30c6fdd4b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b75c829c-e428-4e33-b6fe-b131a382b3bd.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e1ac6fe3-0894-4c97-9913-db02fcc847df.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/44ab7bc1-bd2b-4604-badb-6c89e0917b62.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7559855d-fdca-45b5-9c3e-9406498f0499.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "250 ml",
+            "detailIn": "3.5\" tall",
+            "detailCm": "9 cm tall",
+            "available": true
+          },
+          {
+            "label": "350 ml",
+            "detailIn": "4\" tall",
+            "detailCm": "10 cm tall",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/76a6e4f4-9453-44c1-9731-6d14abe09801.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7a4a8289-ed26-4325-870d-ce7da61b851d.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9102a8bd-ac1f-442f-9aec-67e3d9ae4932.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6536e4a1-bf11-48b5-a833-b2febc390362.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aakaant-heart--glazed-ink",
+        "name": "Glazed Ink",
+        "swatch": "#2E2216",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7bd7d1f2-d6d3-4818-bb59-50366dead838.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1b72be6a-45cb-4fc3-b35e-ebe3bbf1d9cb.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bee12058-fb24-4b3a-a523-3d651e9ea814.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2c728c25-9c11-4e70-9343-ecd6d1151264.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/676fc205-3c5f-4d7d-ab10-b682efa37587.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fdef85a1-4415-4c77-9b79-651dea2f4431.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1d3b6aec-1a15-4a42-941b-dd1f29e2ec14.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/cce011ce-3d49-475f-b022-426c4ea535b5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8b806e6b-fd04-450f-9233-f6a91cf5b91e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6d96bba6-6571-490c-83cd-217840dbc6fc.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f47904f3-ebc1-4ad7-8285-b47395d210e4.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4f2e998e-c8cc-4096-86b1-ed73d7e86cb6.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/16a682d1-fdda-4cd6-a9e1-1dd20775e54c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5b25814e-e5b4-4f8a-993c-9479b5ccfd23.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fc9ed646-e938-4e39-ac57-064688c2d58d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/cbb4cfb7-29b3-4cf9-88b7-52c379155590.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5ead9ec4-f8c0-40da-aeb9-2042cf71eeb6.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f0743e09-da29-4b2c-b4c1-bcf04098d1c7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f14b42ad-4427-4d7a-a2d0-ad2bc220eb61.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e5a8b98d-1be5-4dc1-86da-9cf867c9ef9e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/13d30bdd-ce22-435f-b521-02f83fd633ee.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "250 ml",
+            "detailIn": "3.5\" tall",
+            "detailCm": "9 cm tall",
+            "available": true
+          },
+          {
+            "label": "350 ml",
+            "detailIn": "4\" tall",
+            "detailCm": "10 cm tall",
+            "available": false
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e04b7cf0-46bf-478a-b3c6-a10bdffcc6f6.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2d26c371-4938-43dc-9563-594bb6eaca47.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4b3e77a6-53d3-43af-b643-d7fb451eaf59.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fa51d92d-3ac8-4b04-8f4a-29fb617944ab.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Anahata intention",
+        "body": "PLACEHOLDER: how the piece relates to the Heart Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p016",
+    "handle": "aamoria-heart-pendant",
+    "title": "Aamoria Heart Pendant",
+    "collection": "aamoria",
+    "category": "Heart Chakra Jewellery",
+    "chakra": "heart",
+    "summary": "PLACEHOLDER: one-line story for Aamoria Heart Pendant. Replace with real product copy.",
+    "materialLine": "Hand-finished *metal & stone*",
+    "price": 1899,
+    "priceTodo": true,
+    "tags": [
+      "new",
+      "gift"
+    ],
+    "rating": null,
+    "createdAt": "2026-08-25",
+    "popularity": 55,
+    "bestseller": true,
+    "variants": [
+      {
+        "id": "aamoria-heart-pendant--gold-tone",
+        "name": "Gold Tone",
+        "swatch": "#BD9958",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0a4b8814-33b4-4eae-b338-2a5d07e86cd3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4c251a3a-e4cb-48a8-82c6-1bef3c0d5246.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/75b6f794-e2af-44ed-9282-284858bd9584.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9b02a1ea-54bd-4d8a-a832-7d2f8db833a6.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7452d768-5be3-41c9-b9fa-cb084af340d0.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/88a59352-ba8f-49a3-a368-f720b3dc18f8.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f2e6485c-7294-445e-9478-025dec1f6f74.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9e3d654d-a3e2-48a2-9ba0-88330c23343b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e9b5374f-a1ef-4636-b24f-a930369e1e78.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/79570553-e6f8-4fb2-90e8-15b9076607d1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/162ea12c-cb07-4f01-9990-97a28e616a50.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4ecd8925-8ba6-43a0-a2ff-e999684cbaf7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/058dea3f-5423-4389-a69a-44614a7a21b9.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "Adjustable",
+            "detailIn": "16\"–18\" chain",
+            "detailCm": "40–45 cm chain",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9e3d654d-a3e2-48a2-9ba0-88330c23343b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e9b5374f-a1ef-4636-b24f-a930369e1e78.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9e3d654d-a3e2-48a2-9ba0-88330c23343b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e9b5374f-a1ef-4636-b24f-a930369e1e78.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aamoria-heart-pendant--silver-tone",
+        "name": "Silver Tone",
+        "swatch": "#C9C9C9",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4007f10d-0c1f-4d52-8825-3476b439d918.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a32845ea-84d4-421b-8efb-56091723d84d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/babfe851-ace7-4815-9f8f-3fc90b078701.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8cd8743d-0949-4801-a654-92bc40a5c897.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/015ec193-25aa-4ce3-9b1c-be2687b68f2d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e71bc7dd-925b-47b8-a6a9-9e6e060af2f7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/da987f0b-786b-49b7-867f-a747896e45c3.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/79570553-e6f8-4fb2-90e8-15b9076607d1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/162ea12c-cb07-4f01-9990-97a28e616a50.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9e3d654d-a3e2-48a2-9ba0-88330c23343b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e9b5374f-a1ef-4636-b24f-a930369e1e78.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4ecd8925-8ba6-43a0-a2ff-e999684cbaf7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/058dea3f-5423-4389-a69a-44614a7a21b9.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "Adjustable",
+            "detailIn": "16\"–18\" chain",
+            "detailCm": "40–45 cm chain",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/79570553-e6f8-4fb2-90e8-15b9076607d1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/162ea12c-cb07-4f01-9990-97a28e616a50.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/79570553-e6f8-4fb2-90e8-15b9076607d1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/162ea12c-cb07-4f01-9990-97a28e616a50.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Anahata intention",
+        "body": "PLACEHOLDER: how the piece relates to the Heart Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p017",
+    "handle": "aamoria-heart-ring",
+    "title": "Aamoria Heart Ring",
+    "collection": "aamoria",
+    "category": "Heart Chakra Jewellery",
+    "chakra": "heart",
+    "summary": "PLACEHOLDER: one-line story for Aamoria Heart Ring. Replace with real product copy.",
+    "materialLine": "Hand-finished *metal & stone*",
+    "price": 1999,
+    "priceTodo": true,
+    "tags": [],
+    "rating": null,
+    "createdAt": "2026-07-05",
+    "popularity": 92,
+    "bestseller": false,
+    "variants": [
+      {
+        "id": "aamoria-heart-ring--gold-tone",
+        "name": "Gold Tone",
+        "swatch": "#BD9958",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6074e753-5d6b-432d-9b15-2f61e9cdb019.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c234636f-460e-4546-a5a5-24b78630ea01.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/12bec977-75db-409f-a042-dfcaf3f74fe9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bad4baa2-32d3-4499-b054-4ff0cb90726c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8c458fe5-3dd6-4ff6-ad88-d622aa8362cd.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f141dd09-8423-4474-b020-4d6c9fb72cf0.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/385ebce3-867d-4ce0-81ff-21c3ddcf3c05.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/26738e07-cb9b-4ad0-a837-cd068c267ff6.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7e8ee148-7a8e-41f4-95d9-3d64f62d4403.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/068c8e73-0aae-4cb2-9ded-664035d5312f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e9cfa68a-fbd7-499f-bc89-6357f86aab0f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/055afaff-f684-472f-a4e1-b9d9b49c8e73.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7b491e9b-97d7-4e82-86b7-ac31e3cae695.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "Adjustable",
+            "detailIn": "16\"–18\" chain",
+            "detailCm": "40–45 cm chain",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6074e753-5d6b-432d-9b15-2f61e9cdb019.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c234636f-460e-4546-a5a5-24b78630ea01.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6074e753-5d6b-432d-9b15-2f61e9cdb019.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c234636f-460e-4546-a5a5-24b78630ea01.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aamoria-heart-ring--silver-tone",
+        "name": "Silver Tone",
+        "swatch": "#C9C9C9",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/12bec977-75db-409f-a042-dfcaf3f74fe9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bad4baa2-32d3-4499-b054-4ff0cb90726c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6074e753-5d6b-432d-9b15-2f61e9cdb019.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c234636f-460e-4546-a5a5-24b78630ea01.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8c458fe5-3dd6-4ff6-ad88-d622aa8362cd.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f141dd09-8423-4474-b020-4d6c9fb72cf0.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2ac577f2-f9ef-4eda-a6b5-0f05b71a3ee6.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9247f655-83b6-43b0-afb0-c3873b26b1be.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/57ee3ecd-0b2b-44a8-8ab9-721cb7e7383a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ada37ebc-96ee-4d86-9893-30cda3630822.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0d5367e1-e9b8-4b1f-ab91-384527e0eb25.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ac4f35ef-ccb3-4f83-ab50-148e57cdb1ba.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b6a7116f-3f9e-431c-a1f5-67bdff199187.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e2e3bec4-5adf-4434-a170-ec4021c790cd.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "Adjustable",
+            "detailIn": "16\"–18\" chain",
+            "detailCm": "40–45 cm chain",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/12bec977-75db-409f-a042-dfcaf3f74fe9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bad4baa2-32d3-4499-b054-4ff0cb90726c.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/12bec977-75db-409f-a042-dfcaf3f74fe9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bad4baa2-32d3-4499-b054-4ff0cb90726c.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Anahata intention",
+        "body": "PLACEHOLDER: how the piece relates to the Heart Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p018",
+    "handle": "aamoria-heart-bracelet",
+    "title": "Aamoria Heart Bracelet",
+    "collection": "aamoria",
+    "category": "Heart Chakra Jewellery",
+    "chakra": "heart",
+    "summary": "PLACEHOLDER: one-line story for Aamoria Heart Bracelet. Replace with real product copy.",
+    "materialLine": "Hand-finished *metal & stone*",
+    "price": 2099,
+    "priceTodo": true,
+    "tags": [
+      "limited"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-12",
+    "popularity": 29,
+    "bestseller": false,
+    "variants": [
+      {
+        "id": "aamoria-heart-bracelet--gold-tone",
+        "name": "Gold Tone",
+        "swatch": "#BD9958",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e5c2c513-1e4e-45d5-82df-383126fedc26.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0bcdffb7-1b9f-4658-86b6-9a59dbd3cdf7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/77ac5bf4-ed53-4a17-9f36-33bc87a14d65.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/40beada6-27dd-4ae2-9449-e00939d055d3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/81833ae7-03b1-4ea3-b8ad-22927f01c8a0.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4854bc0e-6b39-418f-9706-4ac1802ae13f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9ff74d04-59af-4f7e-b572-030acd8b37d5.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/04cdbc63-c007-42ed-9230-d225ec413daa.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0e2357e6-0abb-4cd8-8a5a-28308ed17164.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f4b5341e-d0a9-492f-8e96-453b7836a314.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a039e4f9-5a49-4c78-8256-85adfbd1b223.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/847ed034-b2d6-4204-88b9-6658ef239fe9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c66a2976-43ff-4a19-be61-54e3ebe1a5fd.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3e69bf40-8a6e-480f-9184-4186fa2c0e68.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "Adjustable",
+            "detailIn": "16\"–18\" chain",
+            "detailCm": "40–45 cm chain",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a432d96a-66a3-4873-8b52-089a0bec7431.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7840aa98-9870-4cb9-8a23-08484caca2ae.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/70bd9f7e-8c46-4a4a-9d2e-5ab64495757c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/33b439e9-6f8e-4e01-9a21-f7735268a255.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aamoria-heart-bracelet--silver-tone",
+        "name": "Silver Tone",
+        "swatch": "#C9C9C9",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/19a310c4-abae-4510-9999-b9cbc6073efe.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6805f861-12cb-41aa-b123-d7392d505a54.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/22875857-aa21-4af5-8f8f-61a30a3f628b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d7024c93-89a9-439b-a58b-02c9c4977986.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b48818fa-b28b-41ae-8ea0-cf0854c837ff.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6bce0e90-f75c-42a3-b827-baa2051c5fbb.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3d7d4e05-2a44-4797-9bec-dbf8c909f402.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/999d4b26-b9bf-4e7a-9a88-f91c2176a4ff.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/61a0f6b6-1996-49f7-ac05-027c2d8e6acd.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b084dd78-5931-43c3-bfec-648e2d6c6404.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/49159b24-9ed7-4e4c-a65f-87162320a9f0.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/90c4aa99-e5f6-4df0-a526-94a598ada719.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f451b67b-bba6-44aa-bca6-d8c883201fe0.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "Adjustable",
+            "detailIn": "16\"–18\" chain",
+            "detailCm": "40–45 cm chain",
+            "available": false
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9d989cbe-0681-4800-a375-312938d7d050.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8f0b4e68-6fad-460d-b179-ff3e88ccbda3.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4d10059d-d1c5-4786-a54e-7d913c52d203.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e3350f17-02a6-4e63-9210-ec2932819632.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Anahata intention",
+        "body": "PLACEHOLDER: how the piece relates to the Heart Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p019",
+    "handle": "aamvaraah-root",
+    "title": "Aamvaraah Muffler · Root",
+    "collection": "aamvaraah",
+    "category": "Mufflers",
+    "chakra": "root",
+    "summary": "PLACEHOLDER: one-line story for Aamvaraah Muffler · Root. Replace with real product copy.",
+    "materialLine": "Hand-woven *soft wool blend*",
+    "price": 2199,
+    "priceTodo": true,
+    "tags": [
+      "new"
+    ],
+    "rating": null,
+    "createdAt": "2026-05-19",
+    "popularity": 66,
+    "bestseller": true,
+    "variants": [
+      {
+        "id": "aamvaraah-root--cream",
+        "name": "Cream",
+        "swatch": "#FFE5B6",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5ea7af2d-8e84-4008-ae43-e4ccdfbefd1b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4533aa40-2463-4df1-8ab3-3f3c682db50a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/43c0e7a8-1f95-4d63-9cbf-8dd6c854a7ae.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/338f852f-3700-476a-a3f9-e79b2e7c644f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7d6fd2d5-0297-4953-ae53-600c2f7ebb40.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8446e00a-d8cb-4670-a307-57cb1002f015.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4139e1d2-7396-4f34-a0d0-cb5bc219ac08.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2d4f5d75-c79c-4beb-a012-22d15ebbf5a2.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0b3f2394-227f-4956-9b58-456eaffd6cb4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0d7bf949-82fd-41c7-bf4d-7b5f49ff6b9b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bda0b488-e60d-4ba7-bd2b-3baef5b593c1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0f6e018a-e672-487c-9c58-1d779da1609e.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "70\" × 12\"",
+            "detailCm": "180 × 30 cm",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/20b98aa5-2a8c-4629-8b1d-868b1b7b1a4b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9488daad-d4c1-47e1-b21c-d014c5bb6a4c.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2417884b-15ee-4257-a442-24fb58701c50.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8e271a56-d358-458e-9b3c-70dbedebd505.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aamvaraah-root--earth",
+        "name": "Earth",
+        "swatch": "#6B4A2B",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a1b60f6c-676f-478e-af4f-f001ad384137.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d820873a-3f36-4557-9b92-68743b86d7b2.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/08381120-4e5e-4d50-86ff-d816c923b128.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/82a1edcc-7d4d-438d-a0b7-48df27df7129.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d7ea2736-39ed-4ab9-aba8-2c076fd11852.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2418ab34-5455-455c-af37-1517e6ce12e0.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/b488e961-8f83-4346-9e65-c9c06ff85e4d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/72e4ff01-4d92-4315-87e7-02947733828a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8222a566-bb8b-4504-9ac5-d56f21e49eda.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/17163479-b047-445d-9476-c377af185aaf.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/882dc462-c9e6-4383-a3fa-7decea82ce66.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6a0782d4-9275-41e2-a3c9-a3f68c1ea78e.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "70\" × 12\"",
+            "detailCm": "180 × 30 cm",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3ddc34b7-a7b7-4efd-9f7a-05968647d282.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/66270024-5165-4dcd-83f6-d53b5e16e24b.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/398bd2aa-dc4e-4d63-bd5f-ca2e76f2b960.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/19db3012-ab31-4fc2-b020-564322019854.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aamvaraah-root--gold",
+        "name": "Gold",
+        "swatch": "#BD9958",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5dbec970-b681-408a-ae27-57e53264c7b7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8354a596-894b-4fc7-9f89-276f05b59e7f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2e09161e-baa7-4f9a-9e37-62f1366468d5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5aa6be21-d8d3-46e8-9154-492dbb769688.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0cd0a9fa-16cb-4a1f-b579-ba8d53b753c8.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9cdec660-f59a-4313-8ebf-bbedfa178aa9.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7a947179-e9df-41e0-beec-59f1ddb6722d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/20532c11-1ef4-4730-94f5-f77b0152b579.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ea715fff-06ac-4d3b-af1a-84fe5796d619.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/338bcdf7-3c0e-431e-a7a7-f8f297b12c56.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a0e72be7-b857-4e18-a91a-a781f962970b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/73d7599a-4acc-4475-9d71-00f2372d3f84.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "70\" × 12\"",
+            "detailCm": "180 × 30 cm",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/73d7599a-4acc-4475-9d71-00f2372d3f84.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/dcf2c1a1-8267-44fe-9397-f00a4e780bf4.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9c1d373c-147a-41b3-969f-a76f14e2a6e0.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8e13f9f0-c3a6-4f0b-860a-e003851e79c2.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Muladhara intention",
+        "body": "PLACEHOLDER: how the piece relates to the Root Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p020",
+    "handle": "aamvaraah-sacral",
+    "title": "Aamvaraah Muffler · Sacral",
+    "collection": "aamvaraah",
+    "category": "Mufflers",
+    "chakra": "sacral",
+    "summary": "PLACEHOLDER: one-line story for Aamvaraah Muffler · Sacral. Replace with real product copy.",
+    "materialLine": "Hand-woven *soft wool blend*",
+    "price": 2299,
+    "priceTodo": true,
+    "tags": [
+      "limited"
+    ],
+    "rating": null,
+    "createdAt": "2026-04-26",
+    "popularity": 3,
+    "bestseller": false,
+    "variants": [
+      {
+        "id": "aamvaraah-sacral--cream",
+        "name": "Cream",
+        "swatch": "#FFE5B6",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5bd17ead-435f-46df-afda-6dfb5e0f2eb1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d815f328-a000-4837-b6a8-5a772645fc22.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/78f0042d-dc25-4719-b161-7dd9b3edf5a9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/be24799d-87c1-45c5-ab24-147f9f035ce0.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4e9d1b11-1bc4-4a1c-8a11-cd34d12bed85.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/197f1148-97a3-4b0b-9e9d-cbdb76016e61.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ab9b869a-a6e8-4fd4-b34c-efc4abe52da2.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/da0528d0-805a-4195-9722-478a4e8b8a3d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d3003427-774f-4269-84fa-80b65e38b48a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d86bf4ba-bf3a-4fb6-b2c4-a7ecdea5d2d9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/00aa03e0-4c04-4069-980f-b148757fbf5b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/321825ba-9eba-4494-a8c7-4445ed9b2e29.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "70\" × 12\"",
+            "detailCm": "180 × 30 cm",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e8d0c17c-6a23-411a-a167-bb3ed66f8264.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e6fc6b2a-0951-47c2-bd55-658cfdec637b.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fad52b1c-baed-42c8-87bc-6bada7eab318.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0e78145b-c2d9-4707-9fdf-627708d4a932.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aamvaraah-sacral--earth",
+        "name": "Earth",
+        "swatch": "#6B4A2B",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/05dffcea-4422-4e7c-9ce0-70a7669bc342.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/59c597bf-198d-43a5-be93-b8f617bedcf9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2db4b9a3-fbd9-40fa-a0df-61c01b491f1e.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ede6f157-36f7-4e4b-aee0-609202fdc249.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e3d072f3-99ce-472f-8ee6-e1f2adead9a6.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/80d23f3e-712a-4494-896a-b0d5d8e2c8d9.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ed56fbaa-a5b6-4ba8-b056-fe527ab766d0.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/95ab8f12-b11b-4616-92f2-88cf99c1ec3c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/18eb5dc0-6375-4299-a7e8-d240387ffb18.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/24429aaa-f031-4e77-8363-7b56b313237d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/53d15c71-50e8-4325-8971-43df21e078ec.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/405a8b91-67c8-4490-a0d9-8dba73c925ae.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/49f1c8f2-4c00-4fe2-9b5f-8bb72679c5e0.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "70\" × 12\"",
+            "detailCm": "180 × 30 cm",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/953d2247-f82e-4234-a8b3-b7c4c85cbbf3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3242651e-cd09-48cf-a8ec-495a4cc9f6c7.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/672e6494-c31c-47c4-bf00-6ba6db7259a5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ed419174-48c7-41fb-9819-99160dc05fe3.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aamvaraah-sacral--gold",
+        "name": "Gold",
+        "swatch": "#BD9958",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1cd31257-541e-463c-9c7b-67be533783fa.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7a955e19-e00d-45d7-8a68-797fecddeced.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/19927f2a-8a33-4629-8822-cf30888eb049.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ca9ad01b-21cf-4b1b-bbf3-d03fa26a8d2d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/66addda6-e5be-48fd-8c3d-5740cb75f9a4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c34cf57e-606f-4cab-9d16-cd8fe5500558.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/782f5939-d00a-4382-a9b6-dd907c1915fd.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/196002f1-261e-4221-999b-d943ed7bdb21.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a2b48afe-5a5f-4171-8e29-e40933e5e744.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0bab76a4-e683-4ae6-bd87-047b5dba0a5d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d8289fde-79d2-492d-b305-099fac91b127.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/261ad750-9105-4ef6-b67e-b8c9d316c2e3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e5803d57-7b52-49c4-addc-f76301a579b4.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/eb359482-be41-4a0c-84d3-daf4242eeff4.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "70\" × 12\"",
+            "detailCm": "180 × 30 cm",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ae466f30-d317-439c-ac96-79d5428e45d8.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/762608b2-23b7-4d6b-bf28-dc0d5cdf2e34.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5588344a-f6a5-4a2d-9020-153b635771d3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8192abc9-f4b5-4374-8d60-630c65e164ab.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Svadhisthana intention",
+        "body": "PLACEHOLDER: how the piece relates to the Sacral Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  },
+  {
+    "id": "p021",
+    "handle": "aamvaraah-crown",
+    "title": "Aamvaraah Muffler · Crown",
+    "collection": "aamvaraah",
+    "category": "Mufflers",
+    "chakra": "crown",
+    "summary": "PLACEHOLDER: one-line story for Aamvaraah Muffler · Crown. Replace with real product copy.",
+    "materialLine": "Hand-woven *soft wool blend*",
+    "price": 2399,
+    "priceTodo": true,
+    "tags": [],
+    "rating": null,
+    "createdAt": "2026-03-06",
+    "popularity": 40,
+    "bestseller": false,
+    "variants": [
+      {
+        "id": "aamvaraah-crown--cream",
+        "name": "Cream",
+        "swatch": "#FFE5B6",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4190fbea-90e7-4f87-8ff1-482566e5d10b.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/77aff798-5490-4dd6-98f2-894dc0056ae5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c4e9ba38-70ea-4209-bc3d-7a89e86ea7fb.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9880cd8e-392e-43ee-84e0-e7572b90f5de.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7943b7da-156f-4e1c-9403-13efe2a52c43.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d22c11b2-7c42-43e7-a86a-7a465f5e4103.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/dd0ba199-751c-44ba-81af-a9e273eb5543.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/417b8493-b4c0-452a-8255-92680a027a9c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/51955b2a-cc8a-4252-b234-5430089c8562.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4129385c-f0da-48a7-affe-c15a7651e076.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4d655cf5-bda1-4277-975b-afffc027e7fb.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e229a942-8db8-437e-ba97-2763bd50f853.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e3772aeb-9a99-44b9-af6e-d95b47665d72.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2d260d78-3ed8-4e9a-aa62-c493af476de7.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "70\" × 12\"",
+            "detailCm": "180 × 30 cm",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9b52159d-6a25-4e57-9f3d-a034a3389bbe.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/64d41b6c-8750-40ca-a3aa-713a8881fffb.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3ec3b3b8-d176-4b83-89b5-651d00d6cfa5.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/de3575fe-a9d5-4e58-b7ab-3663206bb92d.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aamvaraah-crown--earth",
+        "name": "Earth",
+        "swatch": "#6B4A2B",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/898b52cc-007c-4bad-a19c-57ad85658626.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c8840e5b-c2c9-41e6-8050-e5355fda1f9c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bb053af6-fa2d-4920-bf47-682779da6aa2.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/38be5232-ef72-45ba-8c22-b99f97f84780.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e29e3aac-5cfd-45db-a217-74972c064d90.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/cf0b1f8a-70f3-42c7-b5d1-705d8a02aa87.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6ea6dba4-00b4-4153-89be-c693ccd9a5f0.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e717d736-8078-4a86-9dbf-5b77f626c454.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/8972df6e-0e26-46a2-827b-4cde2a0c7f09.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/970b5ed0-b77b-4f00-9164-ec20fe793f67.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7b159592-2fca-49a3-8dc3-730ed89bdd38.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/44e816bb-c7d7-4fa3-9d46-01414ee69987.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5bcf557e-fb97-4616-b87f-c6c3240a985d.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3273634e-261d-49e3-a22c-b9a54e0ca9d6.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "70\" × 12\"",
+            "detailCm": "180 × 30 cm",
+            "available": false
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/771540f1-4112-479f-a6c7-2941f95a6cb6.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2c453eed-86fb-4b72-82d9-7f6fd361fcfe.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/23733b23-a15b-4e55-8504-c6c21021b68f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/39979d45-2870-44b8-8cc0-245e9686db9d.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "aamvaraah-crown--gold",
+        "name": "Gold",
+        "swatch": "#BD9958",
+        "images": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f8897e4e-9c6e-4e37-bf26-b7be9d8f97ec.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1707154b-56ac-4771-93be-b8543d95316a.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/efe879ae-29c8-4fd8-bd17-8610a2a0bad2.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/34b2b8cd-8f8b-4281-8037-0305ec5a668f.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5df186f3-b444-4723-b54f-ee3b5379a53c.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f33bfced-2e55-4726-a45a-4de349f787f1.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f661edb4-a982-47ed-a836-4912f613d6a3.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0e53e46c-c8ab-4b57-b49a-33b2753e30e9.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/acb6d429-c0a4-4a20-8ed5-2167c5b70f51.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/98260b50-c13b-49e6-8913-2364c295e3ac.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/41e26c1a-ea3a-494a-9bb7-b698ecec3f08.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6d43eb9d-ae80-46e9-b0ec-2231929fafda.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6c4288cd-20d8-4ed6-ae73-c8e1d02b5eb7.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f78656f3-435a-40ee-b823-4d5f1802bfab.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/99925136-ca24-46d5-a135-8b0b6bcf746a.webp"
+            }
+          ]
+        },
+        "sizes": [
+          {
+            "label": "One size",
+            "detailIn": "70\" × 12\"",
+            "detailCm": "180 × 30 cm",
+            "available": true
+          }
+        ],
+        "card": {
+          "product": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ef6b5d25-331f-4a22-a795-65a4e62ede89.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/97367170-f4f0-4fab-86ff-31004d6e0f88.webp"
+            }
+          ],
+          "styled": [
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1c887052-23d4-4516-833d-40a182a0c667.webp"
+            },
+            {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/cfc8d060-8e4c-4772-b902-c8225019fe89.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "details": [
+      {
+        "title": "Shape and Feel",
+        "body": "PLACEHOLDER: describe the form, texture and how it feels in the hand."
+      },
+      {
+        "title": "Material and Care",
+        "body": "PLACEHOLDER: materials used and how to care for the piece."
+      },
+      {
+        "title": "Returns & Exchange",
+        "body": "PLACEHOLDER: link to the returns policy and summarise the window."
+      }
+    ],
+    "features": [
+      {
+        "title": "Hand-shaped",
+        "body": "PLACEHOLDER: what makes this piece handmade."
+      },
+      {
+        "title": "Sahasrara intention",
+        "body": "PLACEHOLDER: how the piece relates to the Crown Chakra."
+      },
+      {
+        "title": "Made in India",
+        "body": "PLACEHOLDER: where and by whom it is made."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "PLACEHOLDER: Is every piece identical?",
+        "a": "PLACEHOLDER: explain natural variation in handmade pieces."
+      },
+      {
+        "q": "PLACEHOLDER: How should I place or wear it?",
+        "a": "PLACEHOLDER: placement or styling guidance."
+      }
+    ]
+  }
+]

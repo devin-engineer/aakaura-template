@@ -1,0 +1,187 @@
+{
+  "label": "About Aakaura",
+  "hero": {
+    "label": "PLACEHOLDER: brand line for the about hero",
+    "desktop": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/329eafaa-34ca-409e-abd5-169cbad1ca13.webp"
+    },
+    "mobile": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d928fb1e-b446-4e48-a2a8-dcb5a53254cf.webp"
+    },
+    "intro": [
+      "PLACEHOLDER: a second line on what Aakaura makes, who shapes each piece by hand, and",
+      "the quiet feeling it holds",
+      ", every day."
+    ],
+    "tagline": "PLACEHOLDER brand line."
+  },
+  "origin": {
+    "label": "Our story",
+    "title": ["PLACEHOLDER", "story title"],
+    "body": "PLACEHOLDER: one line on the idea Aakaura began with.",
+    "storyFill": [
+      ["PLACEHOLDER: a second sentence of about two lines."],
+      ["PLACEHOLDER: a second sentence so this milestone reads at its final length, about three lines."],
+      ["PLACEHOLDER: a second sentence so this milestone reads at its", "final", "length, about three lines."]
+    ],
+    "rows": [
+      {
+        "layout": "squares",
+        "media": [
+          {
+            "image": {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ffdcec22-a247-4bd9-a5d0-531973509429.webp"
+            }
+          },
+          {
+            "image": {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/df7d590b-1392-4070-8833-14cbc1ddc7b0.webp"
+            }
+          },
+          {
+            "video": "https://d116dz6qy5a9nd.cloudfront.net/uploads/videos/dbef2cd4-c301-4ce3-bde0-624ae82af546"
+          }
+        ]
+      },
+      {
+        "layout": "squares",
+        "media": [
+          {
+            "image": {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6841d4ad-09e6-41b4-9591-0d519b01b1c1.webp"
+            }
+          },
+          {
+            "image": {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/60a769a3-fbeb-4720-9bd4-dfea58a8a1e3.webp"
+            }
+          },
+          {
+            "video": "https://d116dz6qy5a9nd.cloudfront.net/uploads/videos/1f2e45d5-1512-4d82-bf70-41e46e70566d"
+          }
+        ]
+      },
+      {
+        "layout": "split",
+        "media": [
+          {
+            "image": {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c6683f7a-93ec-411d-96a2-c6efff928637.png"
+            }
+          },
+          {
+            "video": "https://d116dz6qy5a9nd.cloudfront.net/uploads/videos/2afcfa36-1b76-421d-ae9c-bf3318fde43a"
+          },
+          {
+            "image": {
+              "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ab416404-e94f-4a8e-9bc8-0f4efae9707e.webp"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "craft": {
+    "label": "PLACEHOLDER: made by hand",
+    "video": "https://d116dz6qy5a9nd.cloudfront.net/uploads/videos/b44922d5-e371-4904-8531-39e6e1b6de86",
+    "heading": [
+      "Placeholder Heading,",
+      "And A Second Heading Line."
+    ],
+    "bodyFill": "PLACEHOLDER: a second paragraph about how the pieces are made. Where the workshop is, how long one piece takes to shape, and what the makers care about while they work on it."
+  },
+  "fabric": {
+    "label": "PLACEHOLDER: why choose us",
+    "motif": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/61ed77c2-002d-41d1-bfb5-e2239378d0f9.svg"
+    },
+    "heading": [
+      "Why Choose",
+      "Us?"
+    ],
+    "body": [
+      "PLACEHOLDER: each piece gives a",
+      "grounded yet modern feel",
+      ", a rare blend."
+    ],
+    "wide": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/7f2b9c92-c8de-4c4f-acc3-b7322a63928a.webp"
+    },
+    "squares": [
+      {
+        "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/45c35ac4-10eb-48fb-82ad-09c2019d4aa7.webp"
+      },
+      {
+        "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a906ebb1-d96b-47e3-bb3b-1b40252b4826.webp"
+      }
+    ],
+    "wideCaption": [
+      "PLACEHOLDER: classic fits,",
+      "reimagined for today."
+    ]
+  },
+  "explore": {
+    "heading": "Explore",
+    "cards": [
+      {
+        "collection": "aayam",
+        "subtitle": "PLACEHOLDER short line",
+        "image": {
+          "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d7256b70-85ab-4ae1-a746-1ebd80e28772.png"
+        }
+      },
+      {
+        "collection": "aaroh",
+        "subtitle": "PLACEHOLDER short line",
+        "image": {
+          "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/0f186e0c-8e5e-4eb6-b9fd-035a0e0a46a5.png"
+        }
+      },
+      {
+        "collection": "aatman-kunda",
+        "subtitle": "PLACEHOLDER short line",
+        "image": {
+          "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/dc09245b-e74a-4de2-a14c-7e46935c5197.png"
+        }
+      },
+      {
+        "collection": "aabhas",
+        "subtitle": "PLACEHOLDER short line",
+        "image": {
+          "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/about/media/Frame%202045.webp"
+        }
+      },
+      {
+        "collection": "aakaant",
+        "subtitle": "PLACEHOLDER short line",
+        "image": {
+          "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/028a131a-59b1-41b2-bfc8-eed59c1c91b2.png"
+        }
+      }
+    ]
+  },
+  "people": {
+    "words": [
+      "People",
+      "Of"
+    ],
+    "cells": [
+      "https://d116dz6qy5a9nd.cloudfront.net/uploads/3d43af92-6c27-4705-a9e5-4c849b5d75aa.webp",
+      "word:0",
+      "https://d116dz6qy5a9nd.cloudfront.net/uploads/c4f96eed-b20a-4cff-9ef8-a5abb9c54a58.webp",
+      "https://d116dz6qy5a9nd.cloudfront.net/uploads/d42a5b48-662b-4ac4-94b2-ba7c95ade55f.webp",
+      "https://d116dz6qy5a9nd.cloudfront.net/uploads/204a3fec-7305-46be-be9c-b983187202b6.webp",
+      "https://d116dz6qy5a9nd.cloudfront.net/uploads/e12ba386-9c73-4ef1-94f7-f85493f9cb81.webp",
+      "https://d116dz6qy5a9nd.cloudfront.net/uploads/bdbe7bf9-7b70-4a1d-a7ed-733e8567ff86.webp",
+      "https://d116dz6qy5a9nd.cloudfront.net/uploads/bd69dd0b-edaf-43fb-b82a-df9bc2742abb.webp",
+      "https://d116dz6qy5a9nd.cloudfront.net/uploads/c766cbc1-59fb-4466-8f7f-19aeebb9b649.webp",
+      "word:1",
+      "https://d116dz6qy5a9nd.cloudfront.net/uploads/22872aa6-6757-4de6-bb16-686b210de813.webp",
+      "https://d116dz6qy5a9nd.cloudfront.net/uploads/92fcf4d1-67c5-4b17-a148-010008524d29.webp",
+      "https://d116dz6qy5a9nd.cloudfront.net/uploads/eba71930-75dd-4cce-bb71-92c8a08cfa78.webp",
+      "logo",
+      "https://d116dz6qy5a9nd.cloudfront.net/uploads/2b5674c9-6b83-43db-8e69-1f10d2bc7abf.webp",
+      ""
+    ]
+  }
+}

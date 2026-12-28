@@ -1,0 +1,154 @@
+[
+  {
+    "slug": "aayam",
+    "name": "Aayam",
+    "category": "Wall Hangings",
+    "descriptor": "For walls that hold intention",
+    "layout": "standard",
+    "hero": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/home/slider/6b093278ac3962604b29e2ea/HOMEPAGE.webp"
+    },
+    "thumb": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fc2d95da-c2ed-4746-98ce-dde53a4a498b.webp"
+    },
+    "tagline": [
+      "Aayam",
+      "wall hangings"
+    ],
+    "description": "PLACEHOLDER: collection story for Aayam (Wall Hangings)."
+  },
+  {
+    "slug": "aaroh",
+    "name": "Aaroh",
+    "category": "Figurines",
+    "descriptor": "Small forms for altars and desks",
+    "layout": "standard",
+    "hero": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/home/slider/6afbf2e0223dcdd13b369160/DESKTOP%20NO%2002.webp"
+    },
+    "thumb": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/site/header-nav/men-card-shorts/Frame%202074.webp"
+    },
+    "tagline": [
+      "Aaroh",
+      "figurines"
+    ],
+    "description": "PLACEHOLDER: collection story for Aaroh (Figurines)."
+  },
+  {
+    "slug": "aatman-kunda",
+    "name": "Aatman Kunda",
+    "category": "Wood Earrings",
+    "descriptor": "Lightweight, carved by hand",
+    "layout": "standard",
+    "hero": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/home/slider/6ad9a922b33b0b60360ece19/Artboard%201%20(10).webp"
+    },
+    "thumb": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/617d01b5-4653-4b2d-97f3-242a5bcfa981.webp"
+    },
+    "tagline": [
+      "Aatman Kunda",
+      "wood earrings"
+    ],
+    "description": "PLACEHOLDER: collection story for Aatman Kunda (Wood Earrings)."
+  },
+  {
+    "slug": "aabhas",
+    "name": "Aabhas",
+    "category": "Bag Charms",
+    "descriptor": "A little aura for every bag",
+    "layout": "standard",
+    "hero": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/shop-by-utility/Artboard%201.webp"
+    },
+    "thumb": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/hero/48c75055-4096-44bd-ae1a-5de3aeb3874d/Tops_Category%20(1).webp"
+    },
+    "tagline": [
+      "Aabhas",
+      "bag charms"
+    ],
+    "description": "PLACEHOLDER: collection story for Aabhas (Bag Charms)."
+  },
+  {
+    "slug": "aakaant",
+    "name": "Aakaant",
+    "category": "Mugs",
+    "descriptor": "For slow mornings and quiet rituals",
+    "layout": "standard",
+    "hero": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/79638764-b57a-4ad3-95b0-0b6267c4ebb9.webp"
+    },
+    "thumb": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d76f29f0-ae88-4ec9-9523-13d601f24088.webp"
+    },
+    "tagline": [
+      "Aakaant",
+      "mugs"
+    ],
+    "description": "PLACEHOLDER: collection story for Aakaant (Mugs)."
+  },
+  {
+    "slug": "aamoria",
+    "name": "Aamoria",
+    "category": "Heart Chakra Jewellery",
+    "descriptor": "Heart Chakra pieces to wear daily",
+    "layout": "standard",
+    "hero": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/diwali-special/hero-strip/Untitled_Artwork%2022.webp"
+    },
+    "thumb": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/site/header-nav/men-card-yoga/Frame%202072.webp"
+    },
+    "tagline": [
+      "Aamoria",
+      "heart chakra jewellery"
+    ],
+    "description": "PLACEHOLDER: collection story for Aamoria (Heart Chakra Jewellery)."
+  },
+  {
+    "slug": "aamvaraah",
+    "name": "Aamvaraah",
+    "category": "Mufflers",
+    "descriptor": "Soft layers for cooler days",
+    "layout": "standard",
+    "hero": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/329eafaa-34ca-409e-abd5-169cbad1ca13.webp"
+    },
+    "thumb": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/site/header-nav/men-card-everyday/Frame%202071.webp"
+    },
+    "tagline": [
+      "Aamvaraah",
+      "mufflers"
+    ],
+    "description": "PLACEHOLDER: collection story for Aamvaraah (Mufflers)."
+  },
+  {
+    "slug": "gifting",
+    "name": "Gifting",
+    "category": "Gift Edit",
+    "descriptor": "Pieces chosen for giving",
+    "layout": "grouped",
+    "hero": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/new-year-celebration/hero-strip/desktop%20(1)-3_50s.webp"
+    },
+    "thumb": {
+      "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/site/header-nav/men-card-vibrant/Frame%202104.webp"
+    },
+    "tagline": [
+      "The Gift",
+      "Edit"
+    ],
+    "description": "PLACEHOLDER: campaign copy for the gifting edit.",
+    "products": [
+      "aabhas-heart",
+      "aabhas-sacral",
+      "aabhas-throat",
+      "aakaant-root",
+      "aakaant-solar-plexus",
+      "aakaant-heart"
+    ]
+  }
+]

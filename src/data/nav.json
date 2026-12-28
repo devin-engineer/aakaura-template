@@ -1,0 +1,77 @@
+{
+  "ticker": {
+    "lead": "PLACEHOLDER: gifting week |",
+    "highlight": "10%",
+    "mid": "OFF | Code:",
+    "code": "AURA10",
+    "href": "/collections/gifting"
+  },
+  "primary": [
+    { "label": "Shop by Chakra", "type": "mega", "menu": "chakra" },
+    { "label": "Collections", "type": "mega", "menu": "collections" },
+    { "label": "Gifting", "type": "link", "href": "/collections/gifting", "tone": "nav-ember" },
+    { "label": "Drops", "type": "link", "href": "/aura-drops", "tone": "nav-gold" },
+    { "label": "About", "type": "link", "href": "/about-us" }
+  ],
+  "mega": {
+    "newBadge": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c36b1f7e-273f-4541-9d29-48dea873ab2e.svg" },
+    "newBadgeMobile": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ef5b300b-c09c-4402-8dff-70bafdb6e8c4.svg" },
+    "cta": [
+      { "label": "Bestsellers", "href": "/bestsellers" },
+      { "label": "Shop All", "href": "/collections" }
+    ],
+    "chakra": {
+      "label": "Shop by Chakra",
+      "group": "Chakras",
+      "railHeading": "More Chakras",
+      "newIndex": 2,
+      "cardImages": [
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/site/header-nav/men-card-yoga/Frame%202072.webp" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/site/header-nav/men-card-everyday/Frame%202071.webp" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/site/header-nav/men-card-vibrant/Frame%202104.webp" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/site/header-nav/men-card-shorts/Frame%202074.webp" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/site/header-nav/fc186a8f-9369-4d1a-8c30-a7032c5a1e01/Artboard%202%20(4).webp" }
+      ],
+      "mobileCardImages": [
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1f66f25d-3617-4dd1-b630-a5e949abb285.webp" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1a86ece6-50a2-44f3-ae5a-ca09f9fa091f.webp" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/site/header-nav/m-men-vibrant/Artboard%201%20(1).webp" }
+      ],
+      "railImages": [
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1966d597-444f-4d2d-919e-6529f071a458.webp" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e645d378-eb7b-4bdc-b069-6f967f6d4424.webp" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/23ee2d46-23d2-4f69-8985-9b703d8dc7dc.webp" }
+      ]
+    },
+    "collections": {
+      "label": "Collections",
+      "group": "Collections",
+      "railHeading": "More Collections",
+      "newIndex": 0,
+      "cardImages": [
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/038cb265-d577-42f1-b397-79301653f08c.png" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ae9e050a-5f9d-45ba-8873-29f84bfa1b28.png" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ceb72b40-8b89-4feb-9d20-98b54a0a856e.png" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f8849348-1a2b-4a58-95ad-7d541a88d431.png" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2ce7cfb3-268c-4d5c-b6a2-c34d1cb8d427.webp" }
+      ],
+      "mobileCardImages": [
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4b547da3-d62a-4ffa-9ced-4d75f3387f37.webp" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/130a3b9e-b45e-456c-b4cd-43bed29e578b.webp" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/1a419226-10fe-4d3d-b3f2-3daf5d2bfaca.webp" }
+      ],
+      "railImages": [
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/692fe9e1-8080-4c51-bb39-ec20df627be4.webp" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/def9781c-9cf1-48a0-b142-09243d77087c.webp" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e5f87625-502c-43a1-b5a8-1ca88dae519b.webp" }
+      ]
+    }
+  },
+  "quickLinks": [
+    { "label": "Bestsellers", "href": "/bestsellers", "tone": null },
+    { "label": "Gifting", "href": "/collections/gifting", "tone": "nav-ember" },
+    { "label": "Shop All", "href": "/collections", "tone": null },
+    { "label": "Drops", "href": "/aura-drops", "tone": "nav-gold" }
+  ],
+  "popularSearches": ["Heart Chakra", "Wall hanging", "Mug", "Earrings", "Gift"]
+}

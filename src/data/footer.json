@@ -1,0 +1,49 @@
+{
+  "instagram": {
+    "heading": "We're on the Gram",
+    "sub": "PLACEHOLDER: an invite to follow along.",
+    "cta": "Follow Us"
+  },
+  "polaroids": [
+    { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/footer/collage/footer-1782911553588-sfaeg2x/5%20(2).webp" },
+    { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/footer/collage/footer-1782911557584-8emi3ap/6.webp" },
+    { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/footer/collage/footer-1782911544081-pk65twz/7.webp" },
+    { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/footer/collage/footer-1782911566476-0sg4js2/9%20(1).webp" },
+    { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/footer/collage/footer-1782911561612-cit50sc/8.webp" },
+    { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/footer/collage/068033fd-9d24-4d14-a4dd-652f8d5925c7/10.webp" }
+  ],
+  "newsletter": {
+    "text": "Join us so you never miss our limited drops and new releases.",
+    "placeholder": "Your Email Address",
+    "submit": "Subscribe"
+  },
+  "socialsLabel": "Socials",
+  "columns": [
+    {
+      "title": "Catalogue",
+      "links": [
+        { "label": "About Us", "href": "/about-us" },
+        { "label": "Shop All", "href": "/collections" },
+        { "label": "Drops", "href": "/aura-drops" },
+        { "label": "Bestsellers", "href": "/bestsellers" },
+        { "label": "Blogs", "href": "/blogs" }
+      ]
+    },
+    { "title": "Get In Touch", "links": [{ "label": "Contact Us", "href": "/contact-us" }] },
+    {
+      "title": "Help",
+      "links": [
+        { "label": "Shipping & Delivery", "href": "/shipping-and-delivery" },
+        { "label": "Return & Exchange", "href": "/returns-and-exchanges" },
+        { "label": "Order Tracking", "href": "/track-order", "tracker": true },
+        { "label": "FAQ's", "href": "/faq" }
+      ]
+    }
+  ],
+  "legal": [
+    { "label": "Privacy Policy", "href": "/privacy-policy" },
+    { "label": "Terms & Conditions", "href": "/terms-and-conditions" }
+  ],
+  "watermarkSun": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f1871cd8-f46b-4efa-b4fa-11567bd2c0d7.svg" },
+  "mobileSun": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6d1c80d8-8f44-44e0-b5b2-3f9d6e35974a.svg" }
+}

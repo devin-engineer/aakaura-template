@@ -1,0 +1,20 @@
+{
+  "title": "My Bag",
+  "empty": {
+    "heading": "Bag looks empty",
+    "subtitle": "Looks like you haven't added anything yet",
+    "cta": { "label": "Start Shopping", "href": "/collections" }
+  },
+  "picks": { "heading": "Other", "accent": "Popular Picks" },
+  "promo": {
+    "enabled": true,
+    "headline": "PLACEHOLDER: Offer",
+    "priceText": "₹TODO",
+    "strikethroughPrice": "₹TODO",
+    "suffixText": "each",
+    "couponCode": "TODO"
+  },
+  "footerTag": { "enabled": true, "text": "PLACEHOLDER: offer on checkout" },
+  "totalLabel": "Total:",
+  "checkoutLabel": "Checkout"
+}

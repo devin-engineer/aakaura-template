@@ -1,0 +1,22 @@
+{
+  "fresh": {
+    "label": "Fresh Drops",
+    "carouselLabel": "Fresh drops carousel",
+    "lead": null,
+    "accent": "Fresh",
+    "rest": "Drops",
+    "subtitle": "New shapes. Same aura.",
+    "cta": { "label": "See All", "ariaLabel": "See all fresh drops", "href": "/collections" },
+    "thread": null
+  },
+  "loved": {
+    "label": "Most Loved Pieces",
+    "carouselLabel": "Most loved carousel",
+    "lead": "Most",
+    "accent": "Loved",
+    "rest": "Pieces",
+    "subtitle": "PLACEHOLDER: the pieces people keep coming back to.",
+    "cta": { "label": "See All", "ariaLabel": "See all most loved pieces", "href": "/bestsellers" },
+    "thread": { "id": "https://www.shopkshm.com/assets/most-loved/most-loved-thread.svg" }
+  }
+}

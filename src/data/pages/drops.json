@@ -1,0 +1,10 @@
+{
+  "hero": {
+    "kicker": "Aura Drops",
+    "lead": "Shaped beyond the everyday.",
+    "accent": "PLACEHOLDER: Made for special moments. Numbered pieces. No restocks.",
+    "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/curated-drops/Conscious%20drop%20banner%20A.webp" }
+  },
+  "status": { "in-stock": "In Stock", "sold-out": "SOLD OUT" },
+  "piecesLabel": "Pieces"
+}

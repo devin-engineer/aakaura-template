@@ -1,0 +1,179 @@
+{
+  "diary": {
+    "kicker": "BEHIND THE CRAFT",
+    "titleLead": "The",
+    "titleAccent": "Making Diary",
+    "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/pdp/rootsup-pants/diary/design diary_roots up.webp" },
+    "rings": 10
+  },
+  "performance": {
+    "eyebrow": "PERFORMANCE METER",
+    "heading": "Where can you use it?",
+    "imageDesktop": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3b535e25-1e85-414f-bd5b-c488e9dfdb1b.webp" },
+    "imageMobile": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/f557bbac-475d-450b-bf26-9ae8fe0342aa.webp" },
+    "activities": [
+      {
+        "icon": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ae030285-f503-4e1c-865c-42d09e18f3fb.svg",
+        "title": "Yoga",
+        "desc": "Needs stretches, holds and inversions",
+        "rating": 5
+      },
+      {
+        "icon": "https://d116dz6qy5a9nd.cloudfront.net/uploads/290ca1a9-aa28-4ea6-879d-9dc2a3ccd892.svg",
+        "title": "Travel",
+        "desc": "Needs comfort and easy movement",
+        "rating": 4
+      },
+      {
+        "icon": "https://d116dz6qy5a9nd.cloudfront.net/uploads/413c7475-fd24-4221-a058-5d3548fdcd11.svg",
+        "title": "Work",
+        "desc": "Needs long hours of seated ease",
+        "rating": 4
+      },
+      {
+        "icon": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5a376126-d948-43c5-b232-4681729873d8.svg",
+        "title": "Dance / Gym",
+        "desc": "Needs full range of movement",
+        "rating": 3
+      }
+    ]
+  },
+  "marquee": {
+    "words": ["HAND-SHAPED", "SMALL BATCH"],
+    "icons": [
+      "https://d116dz6qy5a9nd.cloudfront.net/uploads/78395f8c-7ea0-4b65-85e9-a7f5f03336a7.svg",
+      "https://d116dz6qy5a9nd.cloudfront.net/uploads/2a7a5916-f0c1-46c9-bc98-b61e86756126.svg"
+    ]
+  },
+  "natural": {
+    "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/pdp/rootsup-pants/marquee/Untitled_Artwork 46.webp" }
+  },
+  "mobility": {
+    "heroImage": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ffea520f-350f-4b50-93f4-ce3abec0f4fe.webp" },
+    "cards": [
+      {
+        "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fdba5958-54aa-4222-8fa1-a4e4ff114a9f.webp" },
+        "title": "PLACEHOLDER: Secure Hem",
+        "body": "PLACEHOLDER: hem stays put while you move",
+        "dark": false
+      },
+      {
+        "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/pdp/rootsup-pants/mobility/grid-card-2/2-1796393302658.webp" },
+        "title": "PLACEHOLDER: Hand-Finished Detail",
+        "body": "PLACEHOLDER: motif added by hand, stitch by stitch",
+        "dark": true
+      },
+      {
+        "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/pdp/rootsup-pants/mobility/grid-card-3/3-1796393308135.webp" },
+        "title": "PLACEHOLDER: Easy to Live In",
+        "body": "PLACEHOLDER: soft natural fibre, made to breathe",
+        "dark": false
+      }
+    ],
+    "videoDesktop": "https://cdn.shopify.com/videos/c/vp/1cd96225f32542a58e2d7c250e4c0baf/1cd96225f32542a58e2d7c250e4c0baf.SD-480p-1.5Mbps-102712475.mp4",
+    "videoMobile": "https://cdn.shopify.com/videos/c/vp/34bd20c084294bb1a11324a96666847d/34bd20c084294bb1a11324a96666847d.SD-480p-0.9Mbps-102712514.mp4",
+    "poster": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5038ca5a-e556-43bd-8782-0d6617a4ebd3.png" }
+  },
+  "feelsDifferent": {
+    "titleLead": "Why Aakaura",
+    "titleAccent": "Feels Different",
+    "left": {
+      "label": "What you Have",
+      "title": "Regular Activewear",
+      "model": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/97bbff5f-47cf-4287-8282-b8a72183d51d.webp" },
+      "features": [
+        {
+          "icon": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2724d768-9e76-46c3-b19c-edb82a3f78de.svg",
+          "label": "PLACEHOLDER: Holds Heat",
+          "sub": "PLACEHOLDER: tight synthetic knit"
+        },
+        {
+          "icon": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6ed19770-5f94-4057-a395-f1f504d8b0c0.svg",
+          "label": "PLACEHOLDER: Clings & Odours",
+          "sub": "PLACEHOLDER: traps sweat and oils"
+        },
+        {
+          "icon": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ba5e3db2-ce8c-4e26-82bc-7ff274ed1362.svg",
+          "label": "PLACEHOLDER: Body-Hugging",
+          "sub": "PLACEHOLDER: rubs and irritates skin"
+        }
+      ]
+    },
+    "right": {
+      "label": "What you Need",
+      "title": "Aakaura",
+      "model": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4d83bf11-f46e-474e-9aae-450d4e75a197.webp" },
+      "features": [
+        {
+          "icon": "https://d116dz6qy5a9nd.cloudfront.net/uploads/e16b03fa-2131-489a-98e7-e7de2b106d66.svg",
+          "label": "PLACEHOLDER: Lets Air Flow",
+          "sub": "PLACEHOLDER: breathable natural weave"
+        },
+        {
+          "icon": "https://d116dz6qy5a9nd.cloudfront.net/uploads/9c91dac1-6fd3-4da6-9edb-14dae2dff758.svg",
+          "label": "PLACEHOLDER: Stays Fresh",
+          "sub": "PLACEHOLDER: keeps you cool and dry"
+        },
+        {
+          "icon": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6a6dc22b-2154-4bde-908f-7f70877a5825.svg",
+          "label": "PLACEHOLDER: Free & Easy Fits",
+          "sub": "PLACEHOLDER: falls softly away from body"
+        }
+      ]
+    },
+    "chevron": "https://www.shopkshm.com/assets/pdp/fd-comparison-arrows.svg"
+  },
+  "questions": {
+    "titleLead": "Questions",
+    "titleRest": "we often hear"
+  },
+  "style": {
+    "title": "Style It Your Way",
+    "subtitle": "COMMUNITY WALL",
+    "looks": [
+      { "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/pdp/rootsup-pants/style-effortlessly/12/Roots Up 2.webp" } },
+      { "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/71d9ae8a-dd36-46fe-becb-26bf3e0dd9f9.webp" } },
+      { "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c64042d3-1a22-4d0e-95f8-abc8ff2c7f5a.webp" } },
+      { "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/614eb9ad-5751-4b4d-8a0f-105abafbd811.webp" } },
+      { "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/33d343df-6b4b-45dc-b11a-04649d448269.webp" } }
+    ],
+    "pairing": {
+      "hintLeft": "PLACEHOLDER: pair it with a checked shirt or zip jacket and a cap.",
+      "hintRight": "PLACEHOLDER: finish with sandals or low-top sneakers.",
+      "label": "STYLING IDEAS",
+      "leftTiles": [
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/c8f98ee7-7349-47ac-8079-cd0f0938d5aa.webp" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/a1e845b0-9c7a-454b-89a9-3ef4f6d13018.webp" }
+      ],
+      "center": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bef85d2d-5dc3-458d-8220-73f360c34c11.webp" },
+      "rightTiles": [
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/bba2f2f0-077c-47b5-944a-5e9bd0a4832f.webp" },
+        { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5c8f44f0-72a4-496a-8bf4-a65a3514aec2.webp" }
+      ]
+    },
+    "decor": "https://www.shopkshm.com/assets/pdp/style-factory/asset0031-1.svg",
+    "arrows": "https://www.shopkshm.com/assets/pdp/style-factory/union-arrows.svg",
+    "hotspot": "https://www.shopkshm.com/assets/pdp/style-factory/pairing-hotspot-dot.svg",
+    "navArrow": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fd8c4177-d61d-4e13-ac84-9473ad7ef650.svg"
+  },
+  "reviews": {
+    "title": "What they're saying",
+    "emptyTitle": "Be the first to review",
+    "emptyBody": "No reviews yet. Share how this piece feels in your space.",
+    "auditedBy": "Aakaura",
+    "sortLabel": "Most Recent",
+    "writeLabel": "Write a Review",
+    "verifiedLabel": "Verified Purchase",
+    "bigStar": "https://d116dz6qy5a9nd.cloudfront.net/uploads/77abb600-d270-41cd-b431-5b6a4b235b04.svg",
+    "barStar": "https://d116dz6qy5a9nd.cloudfront.net/uploads/38150390-c3f9-491e-ab37-a73527c7a0b8.svg",
+    "reviewStar": "https://d116dz6qy5a9nd.cloudfront.net/uploads/ead23e47-1688-4034-b074-3cef4aa27b98.svg",
+    "sortIcon": "https://d116dz6qy5a9nd.cloudfront.net/uploads/453b7da3-ea80-4a0e-9355-f4384d40d686.svg",
+    "caret": "https://www.shopkshm.com/assets/icons/asset0019.svg",
+    "verified": "https://www.shopkshm.com/assets/pdp/review-verified.svg",
+    "seeMoreIcon": "https://www.shopkshm.com/assets/icons/caret-double-down-light.svg"
+  },
+  "recommended": {
+    "titlePrefix": "More from",
+    "navArrow": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fd8c4177-d61d-4e13-ac84-9473ad7ef650.svg"
+  }
+}

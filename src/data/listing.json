@@ -1,0 +1,87 @@
+{
+  "noise": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20256%20256%22%3E%3Cfilter%20id%3D%22g%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.78%22%20numOctaves%3D%224%22%20stitchTiles%3D%22stitch%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20filter%3D%22url(%23g)%22%2F%3E%3C%2Fsvg%3E",
+  "collections": {
+    "motif": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2bb60732-17eb-4d80-9c3c-22390ebff528.svg" },
+    "categoryCards": [
+      { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/fc2d95da-c2ed-4746-98ce-dde53a4a498b.webp" },
+      { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6c51f49b-486e-47b6-93dc-9fa57b3ae30b.webp" },
+      { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/617d01b5-4653-4b2d-97f3-242a5bcfa981.webp" },
+      { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/hero/48c75055-4096-44bd-ae1a-5de3aeb3874d/Tops_Category%20(1).webp" },
+      { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d76f29f0-ae88-4ec9-9523-13d601f24088.webp" }
+    ],
+    "promos": [
+      {
+        "type": "editorial",
+        "after": 2,
+        "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/62c8ac7f-1d2a-4538-a7e1-c07938d12152/Artboard%201.webp" },
+        "styledImage": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/62c8ac7f-1d2a-4538-a7e1-c07938d12152/Artboard%202.webp" },
+        "cta": "Shop Now",
+        "href": "/products/aayam-root"
+      },
+      {
+        "type": "editorial",
+        "after": 6,
+        "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/2fb59477-11e6-4fa3-8ad7-a2baecc35f92/male.webp" },
+        "styledImage": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/2fb59477-11e6-4fa3-8ad7-a2baecc35f92/female.webp" },
+        "cta": "Shop Now",
+        "href": "/products/aaroh-sacral"
+      },
+      {
+        "type": "editorial",
+        "after": 12,
+        "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/57e8e1be-a6f2-4577-9228-a37b9408245d/male%20(7).webp" },
+        "styledImage": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/57e8e1be-a6f2-4577-9228-a37b9408245d/female%20(7).webp" },
+        "cta": "Shop Now",
+        "href": "/products/aabhas-heart"
+      },
+      {
+        "type": "discount",
+        "after": 17,
+        "badge": "SPECIAL OFFER",
+        "line1": "TODO%",
+        "line2": "OFF",
+        "sub": "ON ALL PIECES",
+        "couponPrefix": "COUPON CODE:",
+        "couponCode": "TODO",
+        "graphic": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/dd46bad0-3c39-4ee2-90f7-abfb4b6b5263.svg" }
+      },
+      {
+        "type": "editorial",
+        "after": 17,
+        "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/4cdcda49-c1bf-4657-ba5d-306deb9d48e2/Artboard%201.webp" },
+        "styledImage": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/product-list/4cdcda49-c1bf-4657-ba5d-306deb9d48e2/Artboard%201.webp" },
+        "cta": "Shop Now",
+        "href": "/products/aamoria-heart-pendant"
+      },
+      {
+        "type": "campaign",
+        "after": 22,
+        "line1": "आकार",
+        "title": "hand-shaped craft",
+        "subtitle": "Aamvaraah Muffler · Root",
+        "cta": "Shop Now",
+        "href": "/products/aamvaraah-root"
+      }
+    ]
+  },
+  "bestsellers": {
+    "motif": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/59262697-16e2-4450-b6a1-657303e231e2.svg" }
+  },
+  "why": {
+    "thread": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/2539b791-b573-4d62-be25-0275feff28a7.svg" },
+    "rows": [
+      {
+        "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/3b0b198c-a453-472f-8699-1954a352705f.png" },
+        "icon": { "id": "https://kshm-bucket-dev.s3.ap-south-1.amazonaws.com/uploads/052ae51f-d152-49e5-a2f2-d80599500124.svg" }
+      },
+      {
+        "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/5e25ef3d-9339-44da-a903-fa07cbb6c376.webp" },
+        "icon": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4fa42a97-d5d0-4bfb-b158-417a4e554719.svg" }
+      },
+      {
+        "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4b564808-ba2d-48b7-b435-06dd5425a6bf.webp" },
+        "icon": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/611dc200-f915-4a38-ae1e-5f435b55200d.svg" }
+      }
+    ]
+  }
+}

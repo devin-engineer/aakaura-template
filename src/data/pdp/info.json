@@ -1,0 +1,42 @@
+{
+  "_note": "PDP buy box content with no Aakaura source yet. Every PLACEHOLDER/TODO value is to be replaced; images are KSHM placeholder imagery.",
+  "galleryNote": "PLACEHOLDER: scale note (e.g. shown on a 60 cm wall)",
+  "reviewPrompt": "Be the first to review",
+  "priceMeta": "Inclusive of taxes",
+  "badge": {
+    "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/pdp/rootsup-pants/main/svg.webp" },
+    "alt": ""
+  },
+  "offers": [
+    { "label": "PLACEHOLDER First order offer", "code": "TODO1" },
+    { "label": "PLACEHOLDER Bundle of two", "code": "TODO2" },
+    { "label": "PLACEHOLDER Bundle of three", "code": "TODO3" }
+  ],
+  "delivery": {
+    "heading": "Receive it by?",
+    "pinLabel": "Check Pincode",
+    "action": "Check",
+    "change": "Change",
+    "invalid": "Enter a valid 6-digit pincode.",
+    "resultTitle": "PLACEHOLDER: delivery in TODO days",
+    "resultMeta": "Estimate service not connected yet."
+  },
+  "promises": [
+    { "icon": "truck", "label": "Ships in TODO days", "meta": "PAN India.", "link": "Learn More", "href": "/shipping-and-delivery" },
+    { "icon": "return", "label": "Easy Returns", "meta": "within TODO days", "link": "Learn More", "href": "/returns-and-exchanges" }
+  ],
+  "sizeGuide": {
+    "subtitle": "PLACEHOLDER: handmade, sizes vary slightly",
+    "columns": ["Width", "Height", "Depth"],
+    "measure": {
+      "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/6e5ca6e7-8ede-47ef-beb4-cc07adbae599.webp" },
+      "alt": "PLACEHOLDER: measuring diagram",
+      "intro": "PLACEHOLDER: to pick the right size, follow the simple steps outlined below.",
+      "steps": [
+        { "name": "Width", "body": "PLACEHOLDER: measure the free wall or shelf space from left to right, at the height the piece will sit." },
+        { "name": "Height", "body": "PLACEHOLDER: measure from where the top should hang down to the lowest point you want covered." },
+        { "name": "Room", "body": "PLACEHOLDER: leave a hand's width of breathing room around the piece so it does not look crowded." }
+      ]
+    }
+  }
+}

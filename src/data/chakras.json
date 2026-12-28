@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "root",
+    "name": "Root Chakra",
+    "sanskrit": "Muladhara",
+    "color": "#A7342A",
+    "line": "Grounded in stability, anchored in earthy reds."
+  },
+  {
+    "slug": "sacral",
+    "name": "Sacral Chakra",
+    "sanskrit": "Svadhisthana",
+    "color": "#D2732C",
+    "line": "Flowing creativity in warm amber tones."
+  },
+  {
+    "slug": "solar-plexus",
+    "name": "Solar Plexus Chakra",
+    "sanskrit": "Manipura",
+    "color": "#D9A82E",
+    "line": "Inner fire and confidence, in golden yellow."
+  },
+  {
+    "slug": "heart",
+    "name": "Heart Chakra",
+    "sanskrit": "Anahata",
+    "color": "#5B8A4C",
+    "line": "Compassion and balance, held in soft greens."
+  },
+  {
+    "slug": "throat",
+    "name": "Throat Chakra",
+    "sanskrit": "Vishuddha",
+    "color": "#3E7FA6",
+    "line": "Clear expression in calm sky blues."
+  },
+  {
+    "slug": "third-eye",
+    "name": "Third Eye Chakra",
+    "sanskrit": "Ajna",
+    "color": "#4A4A8C",
+    "line": "Intuition and insight in deep indigo."
+  },
+  {
+    "slug": "crown",
+    "name": "Crown Chakra",
+    "sanskrit": "Sahasrara",
+    "color": "#8B5FA6",
+    "line": "Connection and stillness in violet light."
+  }
+]

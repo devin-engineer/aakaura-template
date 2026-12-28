@@ -1,0 +1,57 @@
+[
+  {
+    "number": 5,
+    "edit": "PLACEHOLDER Edit",
+    "status": "sold-out",
+    "month": "TODO 2027",
+    "pieces": 108,
+    "product": "aaroh-third-eye",
+    "description": "PLACEHOLDER: a short story of this limited drop, what inspired it and how it feels to wear, about as long as the reference text.",
+    "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d2dfeac6-8422-4ed8-a664-96a9526b8d5f.webp" },
+    "tint": "184, 116, 0"
+  },
+  {
+    "number": 4,
+    "edit": "PLACEHOLDER Edit",
+    "status": "in-stock",
+    "month": "TODO 2027",
+    "pieces": 108,
+    "product": "aatman-kunda-throat",
+    "description": "PLACEHOLDER: a short story of this limited drop, what inspired it and how it feels to wear, about as long as the reference text.",
+    "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/category/shop-all/curated-drops/4579bbfa-8a0f-4920-9658-6d8f06ee6f99/9.webp" },
+    "tint": "74, 48, 41"
+  },
+  {
+    "number": 3,
+    "edit": "PLACEHOLDER Edit",
+    "status": "in-stock",
+    "month": "TODO 2027",
+    "pieces": 108,
+    "product": "aamoria-heart-pendant",
+    "description": "PLACEHOLDER: a short story of this limited drop, what inspired it and how it feels to wear, about as long as the reference text.",
+    "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/84f8a50b-190f-410b-888b-d5dc811a7ca3.webp" },
+    "tint": "154, 144, 52"
+  },
+  {
+    "number": 2,
+    "edit": "PLACEHOLDER Edit",
+    "status": "sold-out",
+    "month": "TODO 2026",
+    "pieces": 108,
+    "product": "aayam-crown",
+    "description": "PLACEHOLDER: a short story of this limited drop, what inspired it and how it feels to wear, about as long as the reference text.",
+    "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/4d807d9e-87f7-41b0-9f01-adda5d20b9c8.webp" },
+    "tint": "0, 164, 186"
+  },
+  {
+    "number": 1,
+    "edit": "PLACEHOLDER Edit",
+    "status": "sold-out",
+    "month": "TODO 2026",
+    "pieces": 108,
+    "product": "aakaant-heart",
+    "description": "PLACEHOLDER: a short story of this limited drop, what inspired it and how it feels to wear, about as long as the reference text.",
+    "image": { "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/d8596c84-2933-45be-a613-d090a3857bbe.webp" },
+    "tint": "195, 73, 74"
+  }
+]

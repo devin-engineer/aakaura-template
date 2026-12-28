@@ -1,0 +1,11 @@
+{
+  "subtitle": "You can always drop us a message here, and we'd be happy to help.",
+  "secondAddress": { "h": "PLACEHOLDER: Making Unit", "p": "PLACEHOLDER: workshop address, street, city, state and PIN." },
+  "phone": { "label": "Call/WhatsApp:", "value": "PLACEHOLDER: phone number", "href": "tel:+910000000000" },
+  "instagram": { "label": "Instagram:", "value": "@aakaura.in", "href": "https://www.instagram.com/aakaura.in" },
+  "hours": { "label": "Support Hours:", "value": "PLACEHOLDER: 10 AM – 7 PM" },
+  "social": [
+    { "network": "whatsapp", "href": "https://wa.me/" },
+    { "network": "instagram", "href": "https://www.instagram.com/aakaura.in" }
+  ]
+}

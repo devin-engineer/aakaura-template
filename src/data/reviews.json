@@ -1,0 +1,4 @@
+{
+  "_note": "Reviews are intentionally empty: no invented reviews or ratings. Wire the real review provider into catalog.getReviews().",
+  "byProduct": {}
+}

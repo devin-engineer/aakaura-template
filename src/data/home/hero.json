@@ -1,0 +1,67 @@
+{
+  "label": "Featured",
+  "interval": 5000,
+  "slides": [
+    {
+      "title": "Walls that hold intention",
+      "desktop": {
+        "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/home/slider/6aae2f40aec0c64a55be12ef/HomepageBanner_PLP_Newyear_desktop-1797599804796.webp"
+      },
+      "mobile": {
+        "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/home/slider/6aae2f40aec0c64a55be12ef/Newyear%20PLP_Banner_mobile.webp"
+      },
+      "href": "/collections/aayam",
+      "cta": "Shop Now",
+      "tone": "light",
+      "fullLink": false,
+      "ctaLeft": "48%",
+      "ctaBottom": "15%"
+    },
+    {
+      "title": "Gifts that carry meaning",
+      "desktop": {
+        "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/home/slider/6b093278ac3962604b29e2ea/HOMEPAGE.webp"
+      },
+      "mobile": {
+        "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/home/slider/6b093278ac3962604b29e2ea/Artboard%203.webp"
+      },
+      "href": "/collections/gifting",
+      "cta": "Shop Now",
+      "tone": "light",
+      "fullLink": true,
+      "ctaLeft": "50%",
+      "ctaBottom": "8%"
+    },
+    {
+      "title": "आकार to your aura",
+      "desktop": {
+        "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/home/slider/6afbf2e0223dcdd13b369160/DESKTOP%20NO%2002.webp"
+      },
+      "mobile": {
+        "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/home/slider/6afbf2e0223dcdd13b369160/MOBILE%20NO%20O2.webp"
+      },
+      "href": "/collections",
+      "cta": "Shop Now",
+      "tone": "dark",
+      "fullLink": true,
+      "ctaLeft": "50%",
+      "ctaBottom": "8%"
+    },
+    {
+      "title": "Heart Chakra jewellery",
+      "desktop": {
+        "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/home/slider/6ad9a922b33b0b60360ece19/Artboard%201%20(10).webp"
+      },
+      "mobile": {
+        "id": "https://d116dz6qy5a9nd.cloudfront.net/uploads/home/slider/6ad9a922b33b0b60360ece19/Artboard%202%20(10).webp"
+      },
+      "href": "/collections/aamoria",
+      "cta": "Shop Now",
+      "tone": "light",
+      "fullLink": true,
+      "ctaLeft": "47%",
+      "ctaBottom": "12%"
+    }
+  ],
+  "start": 2
+}
