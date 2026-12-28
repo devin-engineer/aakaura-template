@@ -51,7 +51,7 @@ The site is a headless Shopify storefront built on [Hydrogen](https://shopify.de
 
 1. In Shopify admin, install the **Headless** channel, create a storefront and copy its tokens.
 2. Copy `.env.example` to `.env.local` and fill in the store domain and tokens. Metafields need a token.
-3. To start with the template's 21 placeholder products, run `SHOPIFY_STORE_DOMAIN=… SHOPIFY_ADMIN_TOKEN=… npm run seed:shopify`. It overwrites products with the same handles, so don't re-run it after editing them in Shopify. Check that the products and collections are published to the Headless channel.
+3. To start with the template's 21 placeholder products, run `SHOPIFY_STORE_DOMAIN=… SHOPIFY_ADMIN_TOKEN=… npm run seed:shopify`. It overwrites products with the same handles, so don't re-run it after editing them in Shopify. Products are published only to the Headless channel, so install it first.
 4. Rebuild. Catalogue pages refresh from Shopify every 5 minutes.
 
 To try the bag without a store, set `NEXT_PUBLIC_STORE_DOMAIN=mock.shop`. It has its own products, and its checkout takes no payment.

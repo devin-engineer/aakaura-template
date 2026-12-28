@@ -49,11 +49,15 @@ for (const [ownerType, key, name, type] of DEFINITIONS) {
   check(`definition ${key}`, metafieldDefinitionCreate, ["TAKEN"]);
 }
 
-const { publications } = await admin(`{ publications(first: 20, catalogType: APP) { nodes { id } } }`);
+const { publications } = await admin(`{ publications(first: 20, catalogType: APP) { nodes { id name } } }`);
+// Placeholder products must not reach other sales channels such as Online Store or Point of Sale.
+const channels = publications.nodes.filter((p) => /headless|hydrogen/i.test(p.name));
+if (!channels.length) console.warn("No Headless channel found: products are created but not published. Install the channel and run this again.");
 const publish = async (id) => {
+  if (!channels.length) return;
   const { publishablePublish } = await admin(
     `mutation ($id: ID!, $input: [PublicationInput!]!) { publishablePublish(id: $id, input: $input) { userErrors { message } } }`,
-    { id, input: publications.nodes.map((p) => ({ publicationId: p.id })) },
+    { id, input: channels.map((p) => ({ publicationId: p.id })) },
   );
   check(`publish ${id}`, publishablePublish);
 };
