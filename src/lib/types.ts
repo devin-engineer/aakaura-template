@@ -18,6 +18,12 @@ export type SizeOption = {
   detailIn: string;
   detailCm: string;
   available: boolean;
+  /** Shopify variant (finish + size); absent on the local JSON catalogue. */
+  merchandiseId?: string;
+  /** Shopify option names and values, as they appear in linked product URLs. */
+  selectedOptions?: { name: string; value: string }[];
+  /** Set when sizes can be priced separately; otherwise the product price applies. */
+  price?: number;
 };
 
 export type Variant = {
@@ -151,4 +157,4 @@ export type Facet = { key: FacetKey; label: string; options: { value: string; la
 export type FilterState = Record<FacetKey, string[]>;
 
 /** What the bag drawer needs per cart line beyond the stored line: finish swatch and the finish's sizes. */
-export type CartVariantInfo = { swatch: string; sizes: SizeOption[] };
+export type CartVariantInfo = { swatch: string; sizes: SizeOption[]; image: ImageRef };

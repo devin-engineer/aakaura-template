@@ -1,9 +1,9 @@
 /**
  * Catalog data layer. Every page and component reads data through these functions only.
  *
- * Today they read local JSON in src/data. To plug in Aakaura's real backend, reimplement
- * these functions against the API or Prisma and keep the return types (src/lib/types.ts).
- * All functions are async so a network or database source drops in without changing callers.
+ * Products come from Shopify when NEXT_PUBLIC_STORE_DOMAIN is set (src/lib/shopify) and from
+ * src/data/products.json otherwise. Editorial content (collection copy, rails, drops, blogs)
+ * stays in src/data and refers to products and collections by handle.
  */
 import productsJson from "@/data/products.json";
 import collectionsJson from "@/data/collections.json";
@@ -13,10 +13,12 @@ import dropsJson from "@/data/drops.json";
 import blogsJson from "@/data/blogs.json";
 import reviewsJson from "@/data/reviews.json";
 import type { BlogPost, CartVariantInfo, Chakra, Collection, Drop, Facet, ListingItem, ListingQuery, Product, Review, Variant } from "./types";
+import { shopifyEnabled } from "./shopify/config";
+import { getShopifyProducts } from "./shopify/products";
 import { sortItems } from "./sort";
 import { productHref } from "./links";
 
-const products = productsJson as Product[];
+const loadProducts = async (): Promise<Product[]> => (shopifyEnabled ? getShopifyProducts() : (productsJson as Product[]));
 const collections = collectionsJson as Collection[];
 const chakras = chakrasJson as Chakra[];
 const rails = railsJson as Record<"fresh" | "loved" | "cartPicks", string[]>;
@@ -52,6 +54,7 @@ function toListingItem(p: Product, v: Variant, subtitle: "category" | "finish"):
 
 /** Variant-level listing (one card per finish), filtered and sorted. */
 export async function getListing(q: ListingQuery = {}): Promise<ListingItem[]> {
+  const products = await loadProducts();
   let ps = products;
   if (q.handles) {
     const set = new Set(q.handles);
@@ -68,13 +71,13 @@ export async function getListing(q: ListingQuery = {}): Promise<ListingItem[]> {
 
 /** Product-level rail items (first variant of each product), in the given order. */
 export async function getRail(name: keyof typeof rails): Promise<ListingItem[]> {
-  return rails[name]
-    .map((h) => products.find((p) => p.handle === h))
-    .filter((p): p is Product => Boolean(p))
-    .map((p) => toListingItem(p, p.variants[0], "category"));
+  const products = await loadProducts();
+  const picked = rails[name].map((h) => products.find((p) => p.handle === h)).filter((p): p is Product => Boolean(p));
+  return (picked.length ? picked : products.slice(0, rails[name].length)).map((p) => toListingItem(p, p.variants[0], "category"));
 }
 
 export async function getRailForProducts(handles: string[]): Promise<ListingItem[]> {
+  const products = await loadProducts();
   return handles
     .map((h) => products.find((p) => p.handle === h))
     .filter((p): p is Product => Boolean(p))
@@ -82,14 +85,17 @@ export async function getRailForProducts(handles: string[]): Promise<ListingItem
 }
 
 export async function getProducts(): Promise<Product[]> {
+  const products = await loadProducts();
   return products;
 }
 
 export async function getProduct(handle: string): Promise<Product | null> {
+  const products = await loadProducts();
   return products.find((p) => p.handle === handle) ?? null;
 }
 
 export async function getRelated(product: Product, limit = 8): Promise<ListingItem[]> {
+  const products = await loadProducts();
   return products
     .filter((p) => p.handle !== product.handle && (p.collection === product.collection || p.chakra === product.chakra))
     .slice(0, limit)
@@ -117,6 +123,7 @@ export async function getChakra(slug: string): Promise<Chakra | null> {
 }
 
 export async function getDrops(): Promise<(Drop & { item: ListingItem | null })[]> {
+  const products = await loadProducts();
   return [...drops]
     .sort((a, b) => b.number - a.number)
     .map((d) => {
@@ -145,6 +152,7 @@ export async function getFacets(items: ListingItem[]): Promise<Facet[]> {
 
 /** Search (KSHM: GET /search?q=). Matches title, category, collection, chakra, finish. */
 export async function search(query: string, limit = 12): Promise<ListingItem[]> {
+  const products = await loadProducts();
   const q = query.trim().toLowerCase();
   if (!q) return [];
   const terms = q.split(/\s+/);
@@ -172,8 +180,9 @@ export async function getBlogPost(slug: string): Promise<BlogPost | null> {
 
 /** Swatch and sizes of the given variants (bag drawer: colour chip and size dropdown), keyed by variant id. */
 export async function getCartVariantInfo(variantIds: string[]): Promise<Record<string, CartVariantInfo>> {
+  const products = await loadProducts();
   const wanted = new Set(variantIds);
   const out: Record<string, CartVariantInfo> = {};
-  for (const p of products) for (const v of p.variants) if (wanted.has(v.id)) out[v.id] = { swatch: v.swatch, sizes: v.sizes };
+  for (const p of products) for (const v of p.variants) if (wanted.has(v.id)) out[v.id] = { swatch: v.swatch, sizes: v.sizes, image: v.images.product[0] };
   return out;
 }

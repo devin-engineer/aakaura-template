@@ -7,7 +7,7 @@ A Next.js (App Router) + TypeScript + Tailwind storefront template. Its structur
 ```bash
 npm install
 npm run dev          # http://localhost:3100
-npm run typecheck    # tsc --noEmit
+npm run typecheck    # tsc --noEmit + Storefront API query check
 npm run lint         # eslint
 npm run shots        # Playwright screenshots of every route/state → docs/compare/ (dev server must be running)
 npm run parity -- home --vp=desktop,mobile --summary   # DOM + style diff against the KSHM reference dump (docs/ref/dump)
@@ -29,6 +29,8 @@ npm run parity -- home --vp=desktop,mobile --summary   # DOM + style diff agains
 | `not-found` | 404 inside the site chrome |
 | `/api/search?q=` | Search endpoint used by the search drawer and the mobile menu |
 | `/api/quick-add?handle=`, `/api/cart-variants` | Product data for the quick-add modal and the bag's size switch |
+| `/cart` | Opens the bag drawer (Shopify checkout links back here) |
+| `/api/cart`, `/checkout`, `/cart/{id}:{qty}` | Served by Shopify Hydrogen in `src/proxy.ts` when a store is connected |
 | `/sitemap.xml`, `/robots.txt` | SEO |
 
 ## Re-skin
@@ -43,27 +45,53 @@ Tailwind reads all of these in `tailwind.config.ts`. Fonts are loaded in `src/ap
 
 Copy and section content live in `src/data/`: `nav.json` (header, mega menus, ticker, popular searches), `footer.json`, `content.json` (FAQ, policies, about, trust lines, discount, "why"), `home/*.json`, `listing.json`, `category.json`, `cart.json`, `pdp/*.json`, `pages/*.json` and `blogs.json`. Placeholders are marked `PLACEHOLDER` / `TODO`.
 
-## Plug in real data
+## Connect Shopify
 
-All pages read through **`src/lib/catalog.ts`**. Every function is `async` and returns types from `src/lib/types.ts`. To use Aakaura's API or Prisma, reimplement those functions; callers do not change.
+The site is a headless Shopify storefront built on [Hydrogen](https://shopify.dev/docs/storefronts/hydrogen). Without a store it runs on the placeholder catalogue in `src/data` with a browser-only bag.
+
+1. In Shopify admin, install the **Headless** channel, create a storefront and copy its tokens.
+2. Copy `.env.example` to `.env.local` and fill in the store domain and tokens. Metafields need a token.
+3. To start with the template's 21 placeholder products, run `SHOPIFY_STORE_DOMAIN=… SHOPIFY_ADMIN_TOKEN=… npm run seed:shopify`. It overwrites products with the same handles, so don't re-run it after editing them in Shopify. Products are published only to the Headless channel, so install it first.
+4. Rebuild. Catalogue pages refresh from Shopify every 5 minutes.
+
+To try the bag without a store, set `NEXT_PUBLIC_STORE_DOMAIN=mock.shop`. It has its own products, and its checkout takes no payment.
+
+How Shopify data maps to the design:
+
+| Shopify | Site |
+|---|---|
+| Option named `Size`, `Capacity` or `Volume` | Size picker. Any other option is the finish |
+| Product type | Category line under the title |
+| Collection with a handle from `src/data/collections.json` | Collection page and breadcrumb |
+| Tags `new`, `limited`, `firstTime`, `restocked`, `gift` | Ribbons |
+| Tag `price-todo` | The TODO marker next to a placeholder price; remove the tag once the price is real |
+| Metafields `aakaura.chakra`, `summary`, `material_line`, `details`, `features`, `faqs`, `bestseller`, `popularity`, `launch_date` | Matching sections, filters and sort orders |
+| Metafield `aakaura.finishes` | Swatch colour and gallery per finish; without it the product's own Shopify images are used |
+| Variant metafields `aakaura.size_in`, `size_cm` | Size guide |
+
+Prices are shown in rupees, so the store currency must be INR. Collection copy, home rails, drops and blogs still live in `src/data` and refer to products by handle.
+
+## Data layer
+
+All pages read through **`src/lib/catalog.ts`**. Every function is `async` and returns types from `src/lib/types.ts`; the Shopify query and mapping are in `src/lib/shopify/products.ts`.
 - `getListing(query)` returns variant-level rows: one card per finish, which is KSHM's listing shape.
 - `getRail(name)`, `getRailForProducts(handles)` and `getRelated(product)` return product-level rows for carousels.
 - `getProduct`, `getProducts`, `getCollection(s)`, `getChakra(s)`, `getDrops`, `getFacets`, `search` and `getBlog*` cover the rest.
 - `getReviews(productId)` returns `[]` today. A `null` rating hides the rating pill, and the PDP shows "Be the first to review".
 - Images: `ImageRef.id` can be an absolute URL (today's placeholders) or an Aakaura Cloudinary id, which `imageUrl()` in `src/lib/format.ts` transforms.
 
-The cart and wishlist are client-side in `src/components/StoreProvider.tsx`, persisted to localStorage under `aakaura_cart` and `aakaura_wishlist`. Swap that provider for a server cart if needed.
+`src/components/StoreProvider.tsx` holds the bag and wishlist. With a store connected the bag is a Shopify cart (`cart/useShopifyCart.ts`); otherwise it is localStorage (`cart/useLocalCart.ts`). The wishlist is always localStorage.
 
 ## Checkout & tracking
 
-- The Checkout button in `CartDrawer.tsx` opens a "Checkout goes here" dialog. Plug GoKwik or Razorpay into `startCheckout`.
+- The Checkout button sends the shopper to Shopify checkout. Payment gateways such as Razorpay are enabled in Shopify admin. Without a store it opens a "Checkout goes here" dialog.
 - `src/lib/track.ts` provides typed no-op `track('PageView' | 'ViewContent' | 'AddToCart' | 'Search' | 'InitiateCheckout' | 'Purchase', payload)`. Register destinations with `addTrackingSink(...)` (Meta Pixel/CAPI, GA4, GTM). They fire from:
   - PageView: on each route change (`PageViewTracker`)
   - ViewContent: on PDP variant view
   - AddToCart: in `StoreProvider.addToCart`
   - Search: in the search drawer and the mobile menu's search
   - InitiateCheckout: from the Checkout button
-  - Purchase: not fired yet; it belongs on the checkout success page
+  - Purchase: not fired yet; it happens on Shopify checkout and has to be tracked there
 
 ## Reference captures
 

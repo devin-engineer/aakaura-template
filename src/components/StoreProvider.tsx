@@ -1,36 +1,21 @@
 "use client";
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, useSyncExternalStore, type ReactNode } from "react";
+import { readStored } from "@/lib/storage";
 import { track } from "@/lib/track";
-import type { ImageRef } from "@/lib/types";
+import type { CartBackend, CartLine, NewCartLine } from "./cart/types";
+import { useLocalCart } from "./cart/useLocalCart";
+import { CartProvider, useShopifyCart } from "./cart/useShopifyCart";
 
-/** Cart line, modelled on KSHM's `kshm_cart` localStorage entries. */
-export type CartLine = {
-  id: string; // variantId + size
-  variantId: string;
-  productId: string;
-  handle: string;
-  title: string;
-  variantTitle: string; // "Finish / Size"
-  options: { Finish: string; Size: string };
-  price: number;
-  quantity: number;
-  image: ImageRef;
-  url: string;
-};
-
+export type { CartLine };
 export type WishItem = { handle: string; variantId: string };
 
 type Overlay = "cart" | "search" | "menu" | null;
 type Toast = { id: number; title: string; body: string } | null;
 
-type StoreCtx = {
-  cart: CartLine[];
+type StoreCtx = Omit<CartBackend, "add"> & {
   cartCount: number;
-  cartTotal: number;
-  addToCart: (line: Omit<CartLine, "id" | "quantity">, qty?: number) => void;
-  setQuantity: (id: string, qty: number) => void;
-  removeLine: (id: string) => void;
+  addToCart: (line: NewCartLine, qty?: number) => Promise<boolean>;
   wishlist: WishItem[];
   isWished: (handle: string) => boolean;
   toggleWish: (item: WishItem) => void;
@@ -38,82 +23,101 @@ type StoreCtx = {
   open: (o: Exclude<Overlay, null>) => void;
   close: () => void;
   toast: Toast;
+  notify: (title: string, body: string) => void;
   dismissToast: () => void;
   hydrated: boolean;
 };
 
 const Ctx = createContext<StoreCtx | null>(null);
 
-const CART_KEY = "aakaura_cart";
 const WISH_KEY = "aakaura_wishlist";
-
-function read<T>(key: string, fallback: T): T {
-  try {
-    const raw = localStorage.getItem(key);
-    return raw ? (JSON.parse(raw) as T) : fallback;
-  } catch {
-    return fallback;
-  }
-}
 
 const noopSubscribe = () => () => {};
 
-export function StoreProvider({ children }: { children: ReactNode }) {
+/** `shopify` switches the bag from localStorage to the connected Shopify store. */
+export function StoreProvider({ shopify, children }: { shopify: boolean; children: ReactNode }) {
+  if (!shopify) return <LocalStore>{children}</LocalStore>;
+  return (
+    <CartProvider>
+      <ShopifyStore>{children}</ShopifyStore>
+    </CartProvider>
+  );
+}
+
+function useToast() {
+  const [toast, setToast] = useState<Toast>(null);
+  useEffect(() => {
+    if (!toast) return;
+    const t = setTimeout(() => setToast(null), 3500);
+    return () => clearTimeout(t);
+  }, [toast]);
+  const notify = useCallback((title: string, body: string) => setToast({ id: Date.now(), title, body }), []);
+  const dismissToast = useCallback(() => setToast(null), []);
+  return { toast, notify, dismissToast };
+}
+
+type ToastState = ReturnType<typeof useToast>;
+
+function LocalStore({ children }: { children: ReactNode }) {
+  return (
+    <Store backend={useLocalCart()} toastState={useToast()}>
+      {children}
+    </Store>
+  );
+}
+
+function ShopifyStore({ children }: { children: ReactNode }) {
+  const toastState = useToast();
+  const { notify } = toastState;
+  const onError = useCallback((message: string) => notify("Your Bag wasn't updated", message), [notify]);
+  return (
+    <Store backend={useShopifyCart(onError)} toastState={toastState}>
+      {children}
+    </Store>
+  );
+}
+
+function Store({ backend, toastState, children }: { backend: CartBackend; toastState: ToastState; children: ReactNode }) {
   const hydrated = useSyncExternalStore(noopSubscribe, () => true, () => false);
-  const [cart, setCart] = useState<CartLine[]>([]);
   const [wishlist, setWishlist] = useState<WishItem[]>([]);
   const [loaded, setLoaded] = useState(false);
   const [overlay, setOverlay] = useState<Overlay>(null);
-  const [toast, setToast] = useState<Toast>(null);
+  const { cart, cartTotal, add, setQuantity, changeSize, getCheckoutUrl } = backend;
+  const { toast, notify, dismissToast } = toastState;
 
   // Load persisted state once on the client.
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time hydration from localStorage
-    setCart(read<CartLine[]>(CART_KEY, []));
-    setWishlist(read<WishItem[]>(WISH_KEY, []));
+    setWishlist(readStored<WishItem[]>(WISH_KEY, []));
     setLoaded(true);
     const onStorage = (e: StorageEvent) => {
-      if (e.key === CART_KEY) setCart(read<CartLine[]>(CART_KEY, []));
-      if (e.key === WISH_KEY) setWishlist(read<WishItem[]>(WISH_KEY, []));
+      if (e.key === WISH_KEY) setWishlist(readStored<WishItem[]>(WISH_KEY, []));
     };
     window.addEventListener("storage", onStorage);
     return () => window.removeEventListener("storage", onStorage);
   }, []);
 
   useEffect(() => {
-    if (loaded) localStorage.setItem(CART_KEY, JSON.stringify(cart));
-  }, [cart, loaded]);
-  useEffect(() => {
     if (loaded) localStorage.setItem(WISH_KEY, JSON.stringify(wishlist));
   }, [wishlist, loaded]);
 
-  useEffect(() => {
-    if (!toast) return;
-    const t = setTimeout(() => setToast(null), 3500);
-    return () => clearTimeout(t);
-  }, [toast]);
-
-  const addToCart = useCallback<StoreCtx["addToCart"]>((line, qty = 1) => {
-    const id = `${line.variantId}::${line.options.Size}`;
-    setCart((prev) => {
-      const existing = prev.find((l) => l.id === id);
-      if (existing) return prev.map((l) => (l.id === id ? { ...l, quantity: l.quantity + qty } : l));
-      return [...prev, { ...line, id, quantity: qty }];
-    });
-    setToast({ id: Date.now(), title: `${qty} item added to your Bag`, body: line.title });
-    track("AddToCart", {
-      currency: "INR",
-      value: line.price * qty,
-      content_ids: [line.variantId],
-      contents: [{ id: line.variantId, quantity: qty }],
-      content_type: "product",
-    });
-  }, []);
-
-  const setQuantity = useCallback((id: string, qty: number) => {
-    setCart((prev) => (qty <= 0 ? prev.filter((l) => l.id !== id) : prev.map((l) => (l.id === id ? { ...l, quantity: qty } : l))));
-  }, []);
-  const removeLine = useCallback((id: string) => setCart((prev) => prev.filter((l) => l.id !== id)), []);
+  const addToCart = useCallback<StoreCtx["addToCart"]>(
+    async (line, qty = 1) => {
+      const adding = add(line, qty);
+      notify(`${qty} item added to your Bag`, line.title);
+      if (!(await adding)) return false;
+      const id = line.merchandiseId ?? line.variantId;
+      track("AddToCart", {
+        currency: "INR",
+        value: line.price * qty,
+        content_ids: [id],
+        contents: [{ id, quantity: qty }],
+        content_type: "product",
+      });
+      return true;
+    },
+    [add, notify],
+  );
 
   const isWished = useCallback((handle: string) => wishlist.some((w) => w.handle === handle), [wishlist]);
   const toggleWish = useCallback((item: WishItem) => {
@@ -124,10 +128,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     () => ({
       cart,
       cartCount: cart.reduce((n, l) => n + l.quantity, 0),
-      cartTotal: cart.reduce((n, l) => n + l.quantity * l.price, 0),
+      cartTotal,
       addToCart,
       setQuantity,
-      removeLine,
+      changeSize,
+      getCheckoutUrl,
       wishlist,
       isWished,
       toggleWish,
@@ -135,10 +140,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       open: setOverlay,
       close: () => setOverlay(null),
       toast,
-      dismissToast: () => setToast(null),
+      notify,
+      dismissToast,
       hydrated,
     }),
-    [cart, wishlist, overlay, toast, hydrated, addToCart, setQuantity, removeLine, isWished, toggleWish],
+    [cart, cartTotal, addToCart, setQuantity, changeSize, getCheckoutUrl, wishlist, isWished, toggleWish, overlay, toast, notify, dismissToast, hydrated],
   );
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

@@ -10,29 +10,9 @@ import { imageUrl } from "@/lib/format";
 import { k } from "@/lib/parity";
 import type { CartVariantInfo } from "@/lib/types";
 
-/** localStorage key the StoreProvider persists the cart under (it re-reads it on a `storage` event). */
-const CART_KEY = "aakaura_cart";
-
-/**
- * Swap a line for another size of the same finish, keeping its place and quantity (merging into an
- * existing line of that size). The store has no "replace line" action, so this writes the persisted
- * cart and raises the `storage` event the StoreProvider already syncs from.
- */
-function changeLineSize(cart: CartLine[], line: CartLine, size: string) {
-  const id = `${line.variantId}::${size}`;
-  const merge = cart.some((l) => l.id === id);
-  const next = cart.flatMap((l) => {
-    if (l.id === line.id) return merge ? [] : [{ ...l, id, variantTitle: `${l.options.Finish} / ${size}`, options: { ...l.options, Size: size } }];
-    if (l.id === id) return [{ ...l, quantity: l.quantity + line.quantity }];
-    return [l];
-  });
-  localStorage.setItem(CART_KEY, JSON.stringify(next));
-  window.dispatchEvent(new StorageEvent("storage", { key: CART_KEY }));
-}
-
 /** KSHM `MiniCart-filled.CartFilledItemRowEl`: thumbnail, title + price, finish chip, size dropdown, quantity stepper. */
 export function CartLineRow({ line, info }: { line: CartLine; info: CartVariantInfo | undefined }) {
-  const { cart, close, setQuantity } = useStore();
+  const { changeSize, close, setQuantity } = useStore();
   const [sizeOpen, setSizeOpen] = useState(false);
   const sizeRef = useRef<HTMLDivElement>(null);
   const pillRef = useRef<HTMLButtonElement>(null);
@@ -56,14 +36,16 @@ export function CartLineRow({ line, info }: { line: CartLine; info: CartVariantI
         aria-label={line.title}
         className="relative flex size-[84px] flex-[0_0_84px] items-end justify-center overflow-hidden rounded-[8px] bg-ink/[.03]"
       >
-        <Image
-          {...k("MiniCart-filled.CartFilledItemImgInnerEl")}
-          src={imageUrl(line.image, 168, 168)}
-          alt=""
-          width={84}
-          height={84}
-          className="relative h-auto max-h-full w-full max-w-none object-cover object-bottom"
-        />
+        {line.image && (
+          <Image
+            {...k("MiniCart-filled.CartFilledItemImgInnerEl")}
+            src={imageUrl(line.image, 168, 168)}
+            alt=""
+            width={84}
+            height={84}
+            className="relative h-auto max-h-full w-full max-w-none object-cover object-bottom"
+          />
+        )}
       </Link>
       <div {...k("MiniCart-filled.CartFilledItemInfoEl")} className="flex min-w-0 flex-[1_1_0%] flex-col items-start gap-[14px]">
         <div {...k("MiniCart-filled.CartFilledItemTitleColorGroupEl")} className="flex w-full flex-col items-start gap-[8px]">
@@ -135,7 +117,7 @@ export function CartLineRow({ line, info }: { line: CartLine; info: CartVariantI
                         aria-selected={selected}
                         disabled={!s.available}
                         onClick={() => {
-                          if (!selected) changeLineSize(cart, line, s.label);
+                          if (!selected) changeSize(line, s.label, s.merchandiseId);
                           setSizeOpen(false);
                         }}
                         className={`flex w-full items-center whitespace-nowrap rounded-[8px] p-[6px_10px] text-left text-[12px] leading-[16.2px] hover:bg-ink/[.06] disabled:text-ink/30 disabled:line-through disabled:hover:bg-transparent ${selected ? "bg-ink/[.06] font-medium" : ""}`}

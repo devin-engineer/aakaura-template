@@ -30,7 +30,7 @@ export function Toast() {
           <div {...k("StorefrontToast.ToastRowEl")} className="flex h-[48px] w-full items-center justify-between gap-[17px]">
             <div {...k("StorefrontToast.ToastContentEl")} className="flex h-[48px] min-w-0 flex-1 items-center gap-[12px]">
               <div {...k("StorefrontToast.ToastImageHolderEl")} className="relative size-[48px] flex-none overflow-hidden rounded-[8px] bg-card">
-                {line && (
+                {line?.image && (
                   <Image
                     {...k("StorefrontToast.ToastImageFillEl")}
                     src={imageUrl(line.image, 96, 96)}

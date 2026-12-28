@@ -18,7 +18,8 @@ function PickCard({ item }: { item: ListingItem }) {
   const { addToCart, close, isWished, toggleWish } = useStore();
   const router = useRouter();
   const wished = isWished(item.handle);
-  const size = item.sizes.find((s) => s.available)?.label;
+  const option = item.sizes.find((s) => s.available);
+  const size = option?.label;
 
   const view = () => {
     close();
@@ -33,12 +34,13 @@ function PickCard({ item }: { item: ListingItem }) {
     if (!size) return;
     addToCart({
       variantId: item.variantId,
+      merchandiseId: option?.merchandiseId,
       productId: item.productId,
       handle: item.handle,
       title: item.title,
       variantTitle: `${item.colorLabel} / ${size}`,
       options: { Finish: item.colorLabel, Size: size },
-      price: item.price,
+      price: option?.price ?? item.price,
       image: item.primaryImage,
       url: item.href,
     });

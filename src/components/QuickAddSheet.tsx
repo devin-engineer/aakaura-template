@@ -68,6 +68,7 @@ function QuickAddBody({ item, onClose }: { item: ListingItem; onClose: () => voi
   const variant = product?.variants.find((v) => v.id === variantId) ?? product?.variants[0];
   const firstAvailable = variant?.sizes.find((s) => s.available)?.label ?? null;
   const size = variant && picked?.variantId === variant.id && variant.sizes.some((s) => s.label === picked.label && s.available) ? picked.label : firstAvailable;
+  const option = variant?.sizes.find((s) => s.label === size);
   const shownView = variant && variant.images.styled.length > 0 ? view : "product";
   const images = variant ? variant.images[shownView] : [item.primaryImage, item.secondaryImage];
   const href = productHref(item.handle, variant?.id ?? item.variantId);
@@ -77,12 +78,13 @@ function QuickAddBody({ item, onClose }: { item: ListingItem; onClose: () => voi
     addToCart(
       {
         variantId: variant.id,
+        merchandiseId: option?.merchandiseId,
         productId: product.id,
         handle: product.handle,
         title: product.title,
         variantTitle: `${variant.name} / ${size}`,
         options: { Finish: variant.name, Size: size },
-        price: product.price,
+        price: option?.price ?? product.price,
         image: variant.images.product[0],
         url: href,
       },
@@ -119,7 +121,7 @@ function QuickAddBody({ item, onClose }: { item: ListingItem; onClose: () => voi
                 </p>
               )}
               <p {...name("Price")} className="text-[18px] leading-[24.3px] text-ink">
-                <Price value={item.price} todo={item.priceTodo} />
+                <Price value={option?.price ?? item.price} todo={item.priceTodo} />
               </p>
             </div>
             <div {...name("QtyPill")} className="flex h-[28px] items-center justify-center gap-[8px] rounded-[14px] border border-line bg-card p-[10px_8px]">
