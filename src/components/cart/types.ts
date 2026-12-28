@@ -21,7 +21,8 @@ export type NewCartLine = Omit<CartLine, "id" | "quantity">;
 export type CartBackend = {
   cart: CartLine[];
   cartTotal: number;
-  add: (line: NewCartLine, qty: number) => void;
+  /** Resolves to false when the piece could not be added. */
+  add: (line: NewCartLine, qty: number) => Promise<boolean>;
   setQuantity: (id: string, qty: number) => void;
   changeSize: (line: CartLine, size: string, merchandiseId?: string) => void;
   /** Resolves to the checkout page, or null when no store is connected. */

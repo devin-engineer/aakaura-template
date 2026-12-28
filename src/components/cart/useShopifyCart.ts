@@ -12,7 +12,7 @@ const { CartProvider, useCart } = createCartComponents<typeof cartHandlers>();
 export { CartProvider };
 
 type LineChange = { merchandiseId: string; quantity: number } | { id: string; quantity: number; merchandiseId?: string };
-type UpdateCart = ((change: { lines: LineChange[] }, options?: { event: { detail: { products: unknown[] } } }) => Promise<unknown>) & { isDefault: () => boolean };
+type UpdateCart = ((change: { lines: LineChange[] }, options?: { event: { detail: { products: unknown[] } } }) => Promise<{ userErrors?: unknown[] } | undefined>) & { isDefault: () => boolean };
 
 const READY_TIMEOUT_MS = 8000;
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -44,9 +44,11 @@ export function useShopifyCart(onError: (message: string) => void): CartBackend 
     async (line: LineChange, preview?: unknown) => {
       try {
         await until(() => getUpdateCart()?.isDefault() === false && !latest.current.loading);
-        await getUpdateCart()!({ lines: [line] }, preview ? { event: { detail: { products: [preview] } } } : undefined);
+        const result = await getUpdateCart()!({ lines: [line] }, preview ? { event: { detail: { products: [preview] } } } : undefined);
+        return !result?.userErrors?.length;
       } catch (error) {
         onError(error instanceof Error ? error.message : "Please try again.");
+        return false;
       }
     },
     [until, onError],
@@ -109,7 +111,10 @@ export function useShopifyCart(onError: (message: string) => void): CartBackend 
   const add = useCallback<CartBackend["add"]>(
     (line, qty) => {
       const merchandiseId = line.merchandiseId;
-      if (!merchandiseId) return onError("This piece can't be added right now.");
+      if (!merchandiseId) {
+        onError("This piece can't be added right now.");
+        return Promise.resolve(false);
+      }
       if (line.image) setImages((prev) => ({ ...prev, [line.variantId]: line.image! }));
       const preview = {
         id: merchandiseId,
@@ -118,11 +123,13 @@ export function useShopifyCart(onError: (message: string) => void): CartBackend 
         product: { id: line.productId, title: line.title, handle: line.handle },
         selectedOptions: Object.entries(line.options).map(([name, value]) => ({ name, value })),
       };
-      const send = () => update({ merchandiseId, quantity: qty }, preview);
       // The first add creates the cart; a second one sent alongside it would create another.
-      addQueue.current = addQueue.current.then(async () => {
-        const sent = send();
-        if (!latest.current.data.id) await sent;
+      return new Promise<boolean>((resolve) => {
+        addQueue.current = addQueue.current.then(async () => {
+          const sent = update({ merchandiseId, quantity: qty }, preview);
+          void sent.then(resolve);
+          if (!latest.current.data.id) await sent;
+        });
       });
     },
     [update, onError],

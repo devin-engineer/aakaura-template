@@ -35,6 +35,7 @@ export function useLocalCart(): CartBackend {
       if (existing) return prev.map((l) => (l.id === id ? { ...l, quantity: l.quantity + qty } : l));
       return [...prev, { ...line, id, quantity: qty }];
     });
+    return Promise.resolve(true);
   }, []);
 
   const setQuantity = useCallback<CartBackend["setQuantity"]>((id, qty) => {

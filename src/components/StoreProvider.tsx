@@ -15,7 +15,7 @@ type Toast = { id: number; title: string; body: string } | null;
 
 type StoreCtx = Omit<CartBackend, "add"> & {
   cartCount: number;
-  addToCart: (line: NewCartLine, qty?: number) => void;
+  addToCart: (line: NewCartLine, qty?: number) => Promise<boolean>;
   wishlist: WishItem[];
   isWished: (handle: string) => boolean;
   toggleWish: (item: WishItem) => void;
@@ -102,9 +102,10 @@ function Store({ backend, toastState, children }: { backend: CartBackend; toastS
   }, [wishlist, loaded]);
 
   const addToCart = useCallback<StoreCtx["addToCart"]>(
-    (line, qty = 1) => {
-      add(line, qty);
+    async (line, qty = 1) => {
+      const adding = add(line, qty);
       notify(`${qty} item added to your Bag`, line.title);
+      if (!(await adding)) return false;
       const id = line.merchandiseId ?? line.variantId;
       track("AddToCart", {
         currency: "INR",
@@ -113,6 +114,7 @@ function Store({ backend, toastState, children }: { backend: CartBackend; toastS
         contents: [{ id, quantity: qty }],
         content_type: "product",
       });
+      return true;
     },
     [add, notify],
   );

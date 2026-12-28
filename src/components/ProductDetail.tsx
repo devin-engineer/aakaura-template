@@ -72,7 +72,7 @@ export function ProductDetail({ product, collectionName }: { product: Product; c
 
   const add = (goCheckout: boolean) => {
     if (!size) return;
-    addToCart({
+    void addToCart({
       variantId: variant.id,
       merchandiseId: option?.merchandiseId,
       productId: product.id,
@@ -83,6 +83,8 @@ export function ProductDetail({ product, collectionName }: { product: Product; c
       price,
       image: variant.images.product[0],
       url: productHref(product.handle, variant.id),
+    }).then((ok) => {
+      if (!ok) setAddedKey((key) => (key === selectionKey ? null : key));
     });
     setAddedKey(selectionKey);
     if (goCheckout) open("cart");
